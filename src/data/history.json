@@ -9824,6 +9824,76 @@
         "accepted_at": "2026-11-28T01:11:38.949996Z"
       },
       "recorded_at": "2026-11-28T01:12:43.189Z"
+    },
+    {
+      "id": "evt-decision-native-language-threshold-2026-11-29",
+      "record_type": "signal",
+      "record_id": "sig-decision-native-language-threshold-2026-11-29",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-11-29-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Mingzhe Du and colleagues",
+          "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
+          "url": "https://arxiv.org/html/2611.33307v1#S4",
+          "role": "primary_paper",
+          "published_at": "2026-11-24",
+          "retrieved_at": "2026-11-29T00:56:38.833Z",
+          "archive_url": null,
+          "lineage_id": "du-multilingual-decision-models-arxiv-2611-33307-v1"
+        }
+      ],
+      "payload": {
+        "id": "sig-decision-native-language-threshold-2026-11-29",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-11-29",
+        "evidence_since": "2026-11-24",
+        "sources": [
+          {
+            "publisher": "Mingzhe Du and colleagues",
+            "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
+            "url": "https://arxiv.org/html/2611.33307v1#S4",
+            "role": "primary_paper",
+            "published_at": "2026-11-24",
+            "retrieved_at": "2026-11-29T00:56:38.833Z",
+            "archive_url": null,
+            "lineage_id": "du-multilingual-decision-models-arxiv-2611-33307-v1"
+          }
+        ],
+        "title": "English confidence cutoffs were less accurate on accepted Chinese answers",
+        "summary": "A router can act on a decision model's top choice only when its probability clears a cutoff, and ask for clarification or hand off the rest. In a preprint testing 25 open-weight decision models, Mingzhe Du and colleagues set a cutoff for each model so that 95% of accepted answers on matched English questions were correct. Reusing those cutoffs on the matching Chinese questions yielded 93.1% accuracy among accepted answers. When the authors fitted thresholds on half of the English items and tested on held-out items, accepted-answer accuracy was 94.9% in English and 92.9% in Chinese. These are averages across the authors' models and tasks, not results for Taiwanese Mandarin or any deployed router. Before reusing an English cutoff, test independently written local questions. Measure both the share the router accepts and how many it gets right among those it accepts. A stricter cutoff can look better simply by handing off more questions.",
+        "why_it_matters": "An English evaluation can overstate how often a router acts correctly when the language changes.",
+        "our_read": "Validate accepted accuracy and coverage together on held-out local questions before transporting a cutoff.",
+        "second_order_effect": "Moving a decision policy across languages can change how often it accepts wrong answers or sends a case for clarification.",
+        "watch_next": "Compare the original cutoff and a locally fitted cutoff on identical held-out local requests while tracking wrong confident choices and escalations.",
+        "limitations": [
+          "One preprint, with selected leaderboard models and matched benchmark questions. The Chinese result is not a zh-TW or production evaluation."
+        ],
+        "falsifiers": [
+          "A matched, held-out test on the intended workload preserves the target accepted accuracy and useful coverage without local retuning."
+        ]
+      },
+      "note": "A 25-model preprint found that reusing English confidence cutoffs reduced accuracy among accepted Chinese answers on matched benchmark questions; it did not test a Taiwanese production router.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/draft/2026-11-29-decision-language-threshold/docs/editorial-adoptions/2026-11-29-decision-language-threshold.md",
+        "accepted_at": "2026-11-29T01:17:05.190922Z"
+      },
+      "recorded_at": "2026-11-29T01:17:38.727Z"
     }
   ]
 }
