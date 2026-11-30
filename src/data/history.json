@@ -9894,6 +9894,76 @@
         "accepted_at": "2026-11-29T01:17:05.190922Z"
       },
       "recorded_at": "2026-11-29T01:17:38.727Z"
+    },
+    {
+      "id": "evt-antigravity-custom-agent-quota-2026-11-30",
+      "record_type": "signal",
+      "record_id": "sig-antigravity-custom-agent-quota-2026-11-30",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-11-30-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Google Antigravity CLI issue discussion",
+          "title": "Custom-agent quota weighting reported by CLI users and addressed by a repository collaborator",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "role": "primary_report",
+          "published_at": "2026-11-26",
+          "retrieved_at": "2026-11-30T01:04:34.112Z",
+          "archive_url": null,
+          "lineage_id": "google-antigravity-cli-issue-1890"
+        }
+      ],
+      "payload": {
+        "id": "sig-antigravity-custom-agent-quota-2026-11-30",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-11-30",
+        "evidence_since": "2026-11-26",
+        "title": "Antigravity custom agents can draw more subscription quota",
+        "summary": "Choosing a custom agent instead of the default can change how quickly a Google Antigravity subscription runs through its usage allowance. A collaborator on the CLI repository confirmed a higher rate for custom agents, but did not give a multiplier. Two small user tests reported about four times the quota draw per dollar of model usage estimated from recorded tokens and API rates. That is not four times the quota per task or a change in API prices. A third tester, on one Enterprise Plus project using CLI 1.5.20, did not see extra weighting in a five-observation comparison using a pooled meter. The reports differ in plan, version and model settings, so they do not establish which accounts get which rate.",
+        "why_it_matters": "A workflow can use fewer tokens and still spend more of its subscription allowance. Token counts alone do not tell you how many tasks the allowance will cover.",
+        "our_read": "Before switching modes, compare how much quota each uses and what fraction of tasks passes the same acceptance checks on your own plan.",
+        "second_order_effect": "A subscription's metering can favor the default agent even when a custom agent uses less input context.",
+        "watch_next": "Look for a published plan and version breakdown, or repeat the comparison on a fixed task set with an attributable quota meter.",
+        "limitations": [
+          "The numeric results are user reports in one issue discussion. The Enterprise meter was pooled, and none of the reports measured the share of tasks that met a common acceptance standard."
+        ],
+        "falsifiers": [
+          "Matched tests within the affected configuration find equal quota draw after accounting for token usage and other charges."
+        ],
+        "sources": [
+          {
+            "publisher": "Google Antigravity CLI issue discussion",
+            "title": "Custom-agent quota weighting reported by CLI users and addressed by a repository collaborator",
+            "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+            "role": "primary_report",
+            "published_at": "2026-11-26",
+            "retrieved_at": "2026-11-30T01:04:34.112Z",
+            "archive_url": null,
+            "lineage_id": "google-antigravity-cli-issue-1890"
+          }
+        ]
+      },
+      "note": "An Antigravity CLI repository collaborator confirmed higher subscription weighting for custom agents but gave no multiplier. Two user tests measured around fourfold normalized draw; one Enterprise Plus test did not detect extra weighting.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/draft/2026-11-30-antigravity-quota/docs/editorial-adoptions/2026-11-30-antigravity-quota.md",
+        "accepted_at": "2026-11-30T02:09:20.153361Z"
+      },
+      "recorded_at": "2026-11-30T02:11:32.872Z"
     }
   ]
 }
