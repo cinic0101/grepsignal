@@ -9964,6 +9964,97 @@
         "accepted_at": "2026-11-30T02:09:20.153361Z"
       },
       "recorded_at": "2026-11-30T02:11:32.872Z"
+    },
+    {
+      "id": "evt-pred-decision-native-proliferation-resolve-2026-12-01",
+      "record_type": "prediction",
+      "record_id": "pred-decision-native-proliferation-2026-11-30",
+      "expected_version": 3,
+      "kind": "resolve",
+      "proposed_by": "GrepSignal editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "role": "owner_authorized_forecast_resolution",
+        "cycle_id": "cycle-2026-12-01-markdown-001",
+        "run_id": null
+      },
+      "evidence": [
+        {
+          "publisher": "Hugging Face",
+          "title": "Models catalog",
+          "url": "https://huggingface.co/models",
+          "role": "primary_allowed_resolution_source",
+          "published_at": null,
+          "retrieved_at": "2026-12-01T01:20:32.255Z",
+          "archive_url": null,
+          "lineage_id": null
+        },
+        {
+          "publisher": "AWS / Strands Agents",
+          "title": "Strands Decider 2B published adapter and decision-head weights",
+          "url": "https://huggingface.co/StrandsAgents/strands-decider-2B-hobson-v19/tree/main",
+          "role": "qualifying_model_record",
+          "published_at": "2026-10-01",
+          "retrieved_at": "2026-12-01T01:20:32.255Z",
+          "archive_url": null,
+          "lineage_id": "aws-strands-decider-2b-20261001"
+        },
+        {
+          "publisher": "AWS / Strands Agents",
+          "title": "Introducing Strands Decider 2B",
+          "url": "https://strandsagents.com/blog/introducing-strands-decider/",
+          "role": "supporting_dated_release",
+          "published_at": "2026-10-01",
+          "retrieved_at": "2026-12-01T00:58:50.045Z",
+          "archive_url": null,
+          "lineage_id": "aws-strands-decider-2b-20261001"
+        },
+        {
+          "publisher": "Liquid AI",
+          "title": "d1-3B pinned weights",
+          "url": "https://huggingface.co/LiquidAI/d1-3B/tree/051bcc464b01b9f92942b364d9586b0ef5912432",
+          "role": "qualifying_model_record",
+          "published_at": null,
+          "retrieved_at": "2026-12-01T01:20:32.255Z",
+          "archive_url": null,
+          "lineage_id": "liquid-ai-open-d1-20261007"
+        },
+        {
+          "publisher": "Liquid AI",
+          "title": "Open d1: decision models for the edge",
+          "url": "https://huggingface.co/blog/LiquidAI/open-d1#get-started-with-open-d1-decision-models",
+          "role": "supporting_dated_release",
+          "published_at": "2026-10-07",
+          "retrieved_at": "2026-12-01T00:58:50.045Z",
+          "archive_url": null,
+          "lineage_id": "liquid-ai-open-d1-20261007"
+        },
+        {
+          "publisher": "Liquid AI",
+          "title": "d1-3B weight revision, merged October 7",
+          "url": "https://huggingface.co/LiquidAI/d1-3B/discussions/4",
+          "role": "supporting_dated_weight_revision",
+          "published_at": "2026-10-07",
+          "retrieved_at": "2026-12-01T00:58:50.045Z",
+          "archive_url": null,
+          "lineage_id": "liquid-ai-open-d1-20261007"
+        }
+      ],
+      "payload": {
+        "outcome": "true",
+        "supersedes_resolution": null
+      },
+      "note": "The forecast is a hit under its original rule. AWS / Strands Agents released Strands Decider 2B on October 1, 2026, with weights on Hugging Face and a learned choice-scoring head plus a tuned adapter on Qwen3.5-2B. Liquid AI released d1-3B on October 7 with public weights on Hugging Face, a Liquid Foundation Model backbone and a decision path returning option probabilities in one pass without generating answer text. Neither publisher appeared in the accepted evidence at forecast creation. They are distinct organizations and implementations, not extra variants of one release or wrappers around generated text. Strands' earlier prototype and private export do not count as public releases. Liquid's license limits free commercial use above its US$10 million annual revenue threshold; the original rule accepts public weights and does not require unrestricted commercial use. The allowed Models catalog is the source surface; the exact model records and dated release evidence establish the qualifying events. This judgment does not test accuracy, calibration or production use, date the first accessible checkpoint byte, or clear inherited Thread review warnings.",
+      "recorded_at": "2026-12-01T01:21:08.272Z",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/prediction/2026-12-01-decision-native-resolution/docs/editorial-adoptions/2026-12-01-decision-native-resolution.md",
+        "accepted_at": "2026-12-01T01:19:51.921697Z"
+      }
     }
   ]
 }
