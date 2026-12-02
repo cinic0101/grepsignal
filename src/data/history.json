@@ -10055,6 +10055,76 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/prediction/2026-12-01-decision-native-resolution/docs/editorial-adoptions/2026-12-01-decision-native-resolution.md",
         "accepted_at": "2026-12-01T01:19:51.921697Z"
       }
+    },
+    {
+      "id": "evt-grok-build-migration-boundaries-2026-12-02",
+      "record_type": "signal",
+      "record_id": "sig-grok-build-migration-boundaries-2026-12-02",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-02-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Grok / SpaceXSI",
+          "title": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "role": "primary_product_documentation",
+          "published_at": "2026-11-30",
+          "retrieved_at": "2026-12-02T01:01:41.985Z",
+          "archive_url": null,
+          "lineage_id": "grok-build-nov30-announcement"
+        }
+      ],
+      "payload": {
+        "id": "sig-grok-build-migration-boundaries-2026-12-02",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-02",
+        "evidence_since": "2026-11-30",
+        "title": "Grok Build documents two different kinds of coding-agent migration",
+        "summary": "Teams trying a new coding agent can face two separate chores: moving their setup and picking up unfinished work. Grok says its Build terminal can import Claude Code settings, including permissions, environment variables, Model Context Protocol (MCP) server configuration and hooks. It separately documents resuming prior Claude Code or Codex sessions. The settings import is described for Claude Code, not Codex.",
+        "why_it_matters": "A successful settings import does not show that work can resume; successful session resumption does not show that permissions and hooks still behave as intended.",
+        "our_read": "Try a synthetic session and non-secret settings first. Check whether the new terminal loads the intended setup without broadening permissions or losing hooks, then test whether it can keep working without repeating completed actions.",
+        "second_order_effect": "Setup portability and task continuity need separate acceptance checks.",
+        "watch_next": "Look for an independent migration test that compares prompts, tool state, effective permissions and duplicate actions before and after handoff.",
+        "limitations": [
+          "The vendor announcement establishes documented entry points, not effective permission equivalence, complete context or tool fidelity. No reverse migration or behavior across local and cloud sessions was tested."
+        ],
+        "falsifiers": [
+          "Controlled tests show the documented entry points cannot load the named inputs on supported versions, or the publisher retracts or narrows their stated scope."
+        ],
+        "sources": [
+          {
+            "publisher": "Grok / SpaceXSI",
+            "title": "Cursor is now Grok Build",
+            "url": "https://grok.com/news/cursor-is-now-grok-build",
+            "role": "primary_product_documentation",
+            "published_at": "2026-11-30",
+            "retrieved_at": "2026-12-02T01:01:41.985Z",
+            "archive_url": null,
+            "lineage_id": "grok-build-nov30-announcement"
+          }
+        ]
+      },
+      "note": "Narrow proposal about the two documented inbound migration paths; not a test result, permission guarantee, or Thread revision.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/draft/2026-12-02-grok-build-migration/docs/editorial-adoptions/2026-12-02-grok-build-migration.md",
+        "accepted_at": "2026-12-02T01:10:07.284019Z"
+      },
+      "recorded_at": "2026-12-02T01:11:37.308Z"
     }
   ]
 }
