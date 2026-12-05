@@ -1,0 +1,7 @@
+# December 5 editorial adoption: OpenAI model access in Grok Build
+
+The GrepSignal owner approved adopting this exact Signal for preparation of a public draft at 2026-12-05T01:38:33.543631Z. This attestation does not authorize merging or deploying the public draft. The private research review and the public draft are separate actions. The Signal reports model access and billing; it does not change the existing migration Signal, Threads, coverage snapshot, or forecasts.
+
+[OpenAI's December 2 update](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/) reports the agreement. The [Grok Build product catalog](https://docs.grok.com/build/agents-window/models-and-pricing) identifies the models and plan conditions. These are two first-party views of one commercial relationship, not independent rollout tests or an account-specific access guarantee. The Signal is original, link-first factual synthesis; no third-party article text, images or code are reproduced and no third-party reuse license is asserted.
+
+The precise candidate passed independent review again on December 5 after the two sources were read at 01:02:01.591–01:02:02.287 UTC. Its original December 4 retrieval timestamps remain intact. The post-adoption recheck 2026-12-05T01:38:52.518Z–2026-12-05T01:38:55.324Z did not extend that independent evidence window. This documents content adoption and preparation, not live release, account access, or deployment.
