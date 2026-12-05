@@ -10125,6 +10125,97 @@
         "accepted_at": "2026-12-02T01:10:07.284019Z"
       },
       "recorded_at": "2026-12-02T01:11:37.308Z"
+    },
+    {
+      "id": "evt-grok-build-openai-model-access-2026-12-04",
+      "record_type": "signal",
+      "record_id": "sig-grok-build-openai-model-access-2026-12-04",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-04-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "OpenAI",
+          "title": "Our decision on Cursor following its acquisition by SpaceX",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "role": "primary_agreement_announcement",
+          "published_at": "2026-12-02",
+          "retrieved_at": "2026-12-04T00:57:38.057Z",
+          "archive_url": null,
+          "lineage_id": "openai-cursor-agreement-dec02-update"
+        },
+        {
+          "publisher": "Grok Build documentation",
+          "title": "Models & pricing",
+          "url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+          "role": "primary_product_catalog",
+          "published_at": null,
+          "retrieved_at": "2026-12-04T00:57:38.057Z",
+          "archive_url": null,
+          "lineage_id": "grok-build-model-catalog"
+        }
+      ],
+      "payload": {
+        "id": "sig-grok-build-openai-model-access-2026-12-04",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 2,
+        "source_organization_count": 2,
+        "registered_at": "2026-12-04",
+        "evidence_since": "2026-12-02",
+        "sources": [
+          {
+            "publisher": "OpenAI",
+            "title": "Our decision on Cursor following its acquisition by SpaceX",
+            "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+            "role": "primary_agreement_announcement",
+            "published_at": "2026-12-02",
+            "retrieved_at": "2026-12-04T00:57:38.057Z",
+            "archive_url": null,
+            "lineage_id": "openai-cursor-agreement-dec02-update"
+          },
+          {
+            "publisher": "Grok Build documentation",
+            "title": "Models & pricing",
+            "url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+            "role": "primary_product_catalog",
+            "published_at": null,
+            "retrieved_at": "2026-12-04T00:57:38.057Z",
+            "archive_url": null,
+            "lineage_id": "grok-build-model-catalog"
+          }
+        ],
+        "title": "OpenAI says its models will stay in Grok Build after the planned cutoff",
+        "summary": "OpenAI had planned to end model access for Cursor, now called Grok Build, on November 12. After a temporary extension, OpenAI announced a new agreement with SpaceX on December 2 to keep its models available in the coding tool and expand Astra access. Grok Build's model catalog lists GPT-6.2 Astra and Sol. For individual subscribers on the current X Subscription, third-party models require Premium or higher and are billed separately from the plan's included usage, using prepaid credit. Team and legacy plans have different billing rules.\n",
+        "why_it_matters": "A team can consider retaining OpenAI models when evaluating Grok Build, but it should not assume its subscription covers their use.\n",
+        "our_read": "Treat the agreement and catalog as evidence of documented access, not of access for every account. Confirm the intended plan and whether the model can be selected and used before making it a workflow dependency.\n",
+        "second_order_effect": "Choosing a coding tool and choosing a model are partly separate decisions, but plan restrictions and billing still bind them together.\n",
+        "watch_next": "An account-level check on the intended plan verifies that a named model appears in the picker and can complete a request at the documented billing conditions.\n",
+        "limitations": [
+          "The two parties document the agreement and catalog, not independent rollout tests. The exact rollout time, account-specific access and Auto routing were not verified.",
+          "This concerns model selection in Grok Build, not access in ChatGPT or how much work transfers when switching coding tools."
+        ],
+        "falsifiers": [
+          "A later notice changes the agreement, removes the named models, or changes the plan eligibility."
+        ]
+      },
+      "note": "The December 2 update is on OpenAI's older August statement; the date belongs to the update. The second source's list revision date is unknown. Both retrieval timestamps label the end of a shared December 4 UTC client observation interval whose start is in daily Research. No original source bytes, images, or source reuse licence are asserted.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/draft/2026-12-05-grok-build-openai-model-access/docs/editorial-adoptions/2026-12-05-grok-build-openai-model-access.md",
+        "accepted_at": "2026-12-05T01:38:33.543631Z"
+      },
+      "recorded_at": "2026-12-05T01:39:26.387Z"
     }
   ]
 }
