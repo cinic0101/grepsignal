@@ -10216,6 +10216,77 @@
         "accepted_at": "2026-12-05T01:38:33.543631Z"
       },
       "recorded_at": "2026-12-05T01:39:26.387Z"
+    },
+    {
+      "id": "evt-agent-memory-query-logs-2026-12-06",
+      "record_type": "signal",
+      "record_id": "sig-agent-memory-query-logs-2026-12-06",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-06-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Hatchery",
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "role": "primary_experiment_report",
+          "published_at": "2026-12-02",
+          "retrieved_at": "2026-12-06T01:06:32.576Z",
+          "archive_url": null,
+          "lineage_id": "hatchery-tardigrade-memory-evaluation-dec02"
+        }
+      ],
+      "payload": {
+        "id": "sig-agent-memory-query-logs-2026-12-06",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-06",
+        "evidence_since": "2026-12-02",
+        "sources": [
+          {
+            "publisher": "Hatchery",
+            "title": "The bitter lesson for agent memory",
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+            "role": "primary_experiment_report",
+            "published_at": "2026-12-02",
+            "retrieved_at": "2026-12-06T01:06:32.576Z",
+            "archive_url": null,
+            "lineage_id": "hatchery-tardigrade-memory-evaluation-dec02"
+          }
+        ],
+        "title": "Hatchery tests letting agents search their own logs before summarizing them",
+        "summary": "An agent can save a summary after each task, or look up what it actually saw when a later task needs it. Hatchery tested the latter with text search and read-only SQL over prior events. Its log-based setup scored 85.7% on the 600-task DolphinBench at a reported $4.73 for that benchmark. On LongMemEval V2 it scored 79.8%, below another system using search over raw transcripts at 81.2%.\n",
+        "why_it_matters": "A detail that looks unimportant today may decide a future task. Searching the original event lets the agent choose what to compress when it knows the question.\n",
+        "our_read": "Use a searchable, permission-scoped event log as a baseline when evaluating memory. Do not discard summaries on this evidence: in Hatchery's separate cross-session SQL suite, adding an after-task wiki helped some smaller models and gave little or no gain on several stronger ones.\n",
+        "second_order_effect": "Moving work from writing summaries to retrieving evidence shifts what a team should measure: correct recall and use of past facts, access boundaries, and cost and latency at retrieval time.\n",
+        "watch_next": "Compare log search with log search plus summaries using the same model and realistic tasks, with an explicit retention limit and matched costs. Test whether the agent can still find a relevant older fact without resurfacing a superseded instruction or a fact it is no longer allowed to read.\n",
+        "limitations": [
+          "Hatchery evaluated its own system. Some comparison scores are reported by their respective developers. The quoted dollar figure is for one benchmark, not a production cost estimate.",
+          "These results do not establish production latency, safe indefinite retention, privacy behavior or general superiority over summaries."
+        ],
+        "falsifiers": [
+          "An independent matched test finds the advantage disappears under equivalent history access, retention, model and cost constraints."
+        ]
+      },
+      "note": "Exact author-page text observation only. The December 2 author date and December 6 acquisition describe different events. No canonical bytes, image review, licensed reuse, benchmark rerun or independent result replication is implied.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/05825211e656d6efdf0beb50d4feda4c443707ff/docs/editorial-adoptions/2026-12-06-agent-memory-query-logs.md",
+        "accepted_at": "2026-12-06T01:57:38.711831Z"
+      },
+      "recorded_at": "2026-12-06T01:58:46.868Z"
     }
   ]
 }
