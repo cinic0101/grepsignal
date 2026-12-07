@@ -10287,6 +10287,77 @@
         "accepted_at": "2026-12-06T01:57:38.711831Z"
       },
       "recorded_at": "2026-12-06T01:58:46.868Z"
+    },
+    {
+      "id": "evt-gemini-session-rule-updates-2026-12-07",
+      "record_type": "signal",
+      "record_id": "sig-gemini-session-rule-updates-2026-12-07",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-07-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Google",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "role": "primary_product_announcement",
+          "published_at": "2026-12-03",
+          "retrieved_at": "2026-12-07T01:04:07.519Z",
+          "archive_url": null,
+          "lineage_id": "google-gemini-interactions-mid-conversation-dec03"
+        }
+      ],
+      "payload": {
+        "id": "sig-gemini-session-rule-updates-2026-12-07",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-07",
+        "evidence_since": "2026-12-03",
+        "sources": [
+          {
+            "publisher": "Google",
+            "title": "Introducing mid-conversation instructions in the Gemini API",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+            "role": "primary_product_announcement",
+            "published_at": "2026-12-03",
+            "retrieved_at": "2026-12-07T01:04:07.519Z",
+            "archive_url": null,
+            "lineage_id": "google-gemini-interactions-mid-conversation-dec03"
+          }
+        ],
+        "title": "Gemini previews changing rules mid-session without rewriting the prompt prefix",
+        "summary": "Google says apps using Gemini 4 through the Interactions API v1beta can append a system-level instruction during a session. Keep the initial instructions and tool list fixed, and the earlier turns remain eligible for prompt caching. The same preview can add or remove function tools for later turns, but it does not support updates to tools from MCP servers.\n",
+        "why_it_matters": "A long-running agent can switch from taking actions to reviewing them without rebuilding the start of its conversation. That separates a change in what the model is told from a change in how the app enforces permission.\n",
+        "our_read": "Treat the new instruction as guidance to the model, not permission enforcement. The backend still needs to authorize each call even if the model is no longer offered the tool.\n",
+        "second_order_effect": "Teams can evaluate the cost of a rule change separately from whether the rule is enforced. Cache eligibility alone does not establish savings or correct behavior.\n",
+        "watch_next": "On the same workload, compare actual cached-input usage and latency before and after a rule change. Separately verify that the backend denies a no-longer-authorized action.\n",
+        "limitations": [
+          "Google documents a public preview for Gemini 4 in the Interactions API v1beta, not a general Gemini API or MCP capability.",
+          "No call was run. Cache hits, end-to-end savings and authorization outcomes were not measured."
+        ],
+        "falsifiers": [
+          "A matched run with the documented unchanged prefix shows that the earlier turns no longer qualify for cached input after the update."
+        ]
+      },
+      "note": "Text observation of Google's announcement only. No original source bytes, image review, reuse right, serving observation or independent product experiment is asserted.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/f3a8e8dfd5808b9a8db39762bb1b96791de74dc0/docs/editorial-adoptions/2026-12-07-gemini-session-rule-updates.md",
+        "accepted_at": "2026-12-07T01:12:30.653064Z"
+      },
+      "recorded_at": "2026-12-07T01:13:17.945Z"
     }
   ]
 }
