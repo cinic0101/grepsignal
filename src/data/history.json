@@ -10358,6 +10358,97 @@
         "accepted_at": "2026-12-07T01:12:30.653064Z"
       },
       "recorded_at": "2026-12-07T01:13:17.945Z"
+    },
+    {
+      "id": "evt-cohere-reprocessed-live-captions-2026-12-08",
+      "record_type": "signal",
+      "record_id": "sig-cohere-reprocessed-live-captions-2026-12-08",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-08-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Simon Willison",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "role": "primary_implementation_report",
+          "published_at": "2026-12-07",
+          "retrieved_at": "2026-12-08T00:58:59.062Z",
+          "archive_url": null,
+          "lineage_id": "simon-cohere-transcribe-ui-dec07"
+        },
+        {
+          "publisher": "Simon Willison",
+          "title": "Cohere Transcribe UI live transcription worker",
+          "url": "https://github.com/simonw/cohere-transcribe-ui/blob/732c5a85107ff7a2b8a90f0a268e7c2b18dbe3fd/server.py#L181-L333",
+          "role": "primary_implementation_source",
+          "published_at": "2026-12-07",
+          "retrieved_at": "2026-12-08T01:48:59.900Z",
+          "archive_url": null,
+          "lineage_id": "simon-cohere-transcribe-ui-dec07"
+        }
+      ],
+      "payload": {
+        "id": "sig-cohere-reprocessed-live-captions-2026-12-08",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 2,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-08",
+        "evidence_since": "2026-12-07",
+        "sources": [
+          {
+            "publisher": "Simon Willison",
+            "title": "A web app for running live transcription through Cohere Transcribe 2",
+            "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+            "role": "primary_implementation_report",
+            "published_at": "2026-12-07",
+            "retrieved_at": "2026-12-08T00:58:59.062Z",
+            "archive_url": null,
+            "lineage_id": "simon-cohere-transcribe-ui-dec07"
+          },
+          {
+            "publisher": "Simon Willison",
+            "title": "Cohere Transcribe UI live transcription worker",
+            "url": "https://github.com/simonw/cohere-transcribe-ui/blob/732c5a85107ff7a2b8a90f0a268e7c2b18dbe3fd/server.py#L181-L333",
+            "role": "primary_implementation_source",
+            "published_at": "2026-12-07",
+            "retrieved_at": "2026-12-08T01:48:59.900Z",
+            "archive_url": null,
+            "lineage_id": "simon-cohere-transcribe-ui-dec07"
+          }
+        ],
+        "title": "A local demo turns batch speech recognition into revisable live captions",
+        "summary": "Simon Willison's local app shows captions while a person speaks by repeatedly transcribing a growing audio segment with Cohere Transcribe 2. Later passes can revise words already on screen. A pause can finalize text; during continuous speech, a 20-second threshold triggers a commit. The worker drains queued audio before checking the threshold, so a recognition pass can receive more than 20 seconds of audio. This is an application technique, not native streaming from the model.\n",
+        "why_it_matters": "A live interface can show useful text before it is safe to treat that text as a record. A transcript used in a downstream workflow needs a way to tell provisional words from stabilized ones.\n",
+        "our_read": "Evaluate the captioning app and the offline recognizer separately. An offline accuracy or throughput result does not measure how soon readable text appears or how often the live text changes.\n",
+        "second_order_effect": "Products can offer quick feedback without treating an intermediate transcript as final evidence, but they need an explicit handoff for downstream consumers.\n",
+        "watch_next": "On the same audio and hardware, record time to first readable text, time until text stops changing, how often earlier words change, and final word errors. Compare against a native streaming recognizer and separate live preview from any stored transcript.\n",
+        "limitations": [
+          "The author's write-up and pinned implementation describe the same demo. They do not constitute an independent replication.",
+          "No app, model, or audio was run. No live latency, accuracy, laptop resource use, or Mandarin deployment quality was independently measured."
+        ],
+        "falsifiers": [
+          "A check of the demonstrated implementation shows that the live text came from a native streaming inference path rather than repeated transcription of a growing clip."
+        ]
+      },
+      "note": "Bounded observation of the author's write-up and pinned source. No original HTTP capture, screenshots, video, license audit or measured runtime behavior.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/bd5305079ee47081e58873f60a9eb13b817dde69/docs/editorial-adoptions/2026-12-08-cohere-reprocessed-live-captions.md",
+        "accepted_at": "2026-12-08T01:48:33.046279Z"
+      },
+      "recorded_at": "2026-12-08T01:49:57.817Z"
     }
   ]
 }
