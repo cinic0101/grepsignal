@@ -10449,6 +10449,77 @@
         "accepted_at": "2026-12-08T01:48:33.046279Z"
       },
       "recorded_at": "2026-12-08T01:49:57.817Z"
+    },
+    {
+      "id": "evt-vllm-sleep-planning-memory-fit-2026-12-09",
+      "record_type": "signal",
+      "record_id": "sig-vllm-sleep-planning-memory-fit-2026-12-09",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-09-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "vLLM Blog",
+          "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+          "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+          "role": "primary_implementation_report",
+          "published_at": "2026-12-07",
+          "retrieved_at": "2026-12-09T00:59:51.684Z",
+          "archive_url": null,
+          "lineage_id": "vllm-sleep-collocated-rl-dec07"
+        }
+      ],
+      "payload": {
+        "id": "sig-vllm-sleep-planning-memory-fit-2026-12-09",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-09",
+        "evidence_since": "2026-12-07",
+        "sources": [
+          {
+            "publisher": "vLLM Blog",
+            "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+            "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+            "role": "primary_implementation_report",
+            "published_at": "2026-12-07",
+            "retrieved_at": "2026-12-09T00:59:51.684Z",
+            "archive_url": null,
+            "lineage_id": "vllm-sleep-collocated-rl-dec07"
+          }
+        ],
+        "title": "In shared-GPU training, freeing enough memory mattered more than freeing all of it",
+        "summary": "When reinforcement-learning training and the engine that generates its examples take turns on the same GPUs, memory left behind by the idle engine can limit how much the trainer does at once. The vLLM authors report cutting the busiest GPU's sleeping footprint from 16,730 MiB to 3 MiB in a patched DeepSeek-V4.1-Flash rollout setup on NVIDIA GB300s. The remaining 3 MiB was reported as driver state, not model memory. In a separate 46B trainer measurement on those GPUs, the trainer could process two examples at a time instead of one at 12.6 GiB of residue, lifting per-GPU training throughput about 6–7%. Freeing more added less than 1%.\n",
+        "why_it_matters": "A few freed gigabytes can make a larger batch fit, but near-zero idle memory does not by itself make the full training cycle faster. The time spent switching between training and generation also counts.\n",
+        "our_read": "Measure the memory needed to fit the next useful batch before optimizing the idle footprint further. Then check whether the larger batch improves throughput over a full train-and-generate cycle, including wake and sleep.\n",
+        "second_order_effect": "The useful target for sharing a GPU is a workload-specific memory threshold and a tolerable switching cost, not the smallest possible number on a device monitor.\n",
+        "watch_next": "Compare an otherwise matched baseline and checkpoint run on the same hardware. Record per-device idle memory, host memory pressure, first and later wake times, and time and usable output for the complete training and rollout cycle.\n",
+        "limitations": [
+          "The headline DeepSeek configuration used the authors' fork and pending changes; the merged checkpoint executor has a narrower single-node tensor-parallel scope with custom all-reduce disabled.",
+          "The 46B training result and DeepSeek idle measurement are different workloads. The report is one author lineage, not independent replication; it does not establish a full-cycle speedup or results on other hardware."
+        ],
+        "falsifiers": [
+          "A matched repeat reaches the same memory threshold without fitting the two-example microbatch or improving per-GPU trainer throughput."
+        ]
+      },
+      "note": "Bounded text observation of the authors' report. No original HTTP capture, image review, redistribution or local performance claim.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0109377249cbde55c4265466df476b8fca2ed161/docs/editorial-adoptions/2026-12-09-vllm-sleep-planning-memory-fit.md",
+        "accepted_at": "2026-12-09T01:10:33.832276Z"
+      },
+      "recorded_at": "2026-12-09T01:11:19.796Z"
     }
   ]
 }
