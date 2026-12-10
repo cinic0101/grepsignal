@@ -10520,6 +10520,77 @@
         "accepted_at": "2026-12-09T01:10:33.832276Z"
       },
       "recorded_at": "2026-12-09T01:11:19.796Z"
+    },
+    {
+      "id": "evt-theta-training-steps-vs-compute-2026-12-10",
+      "record_type": "signal",
+      "record_id": "sig-theta-training-steps-vs-compute-2026-12-10",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-10-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Weight Space Labs",
+          "title": "Introducing Theta",
+          "url": "https://weightspacelabs.ai/theta/",
+          "role": "primary_research_report",
+          "published_at": "2026-12-08",
+          "retrieved_at": "2026-12-10T00:59:13.253Z",
+          "archive_url": null,
+          "lineage_id": "weight-space-labs-theta-dec08"
+        }
+      ],
+      "payload": {
+        "id": "sig-theta-training-steps-vs-compute-2026-12-10",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-10",
+        "evidence_since": "2026-12-08",
+        "sources": [
+          {
+            "publisher": "Weight Space Labs",
+            "title": "Introducing Theta",
+            "url": "https://weightspacelabs.ai/theta/",
+            "role": "primary_research_report",
+            "published_at": "2026-12-08",
+            "retrieved_at": "2026-12-10T00:59:13.253Z",
+            "archive_url": null,
+            "lineage_id": "weight-space-labs-theta-dec08"
+          }
+        ],
+        "title": "Theta took fewer training steps, but the steps cost more",
+        "summary": "Theta learns a compact representation of neural-network weights. Instead of changing the weights directly, an optimizer can change this representation and decode it back to weights at each step. Weight Space Labs reports that Theta-200M reached 66% test accuracy on a small CIFAR-10 image classifier in a median 2,822 steps, versus 7,934 for Adam at the published setting and 5,804 for tuned Adam on the weights. The report's approximate compute estimates are about 200 trillion floating-point operations for the Theta run and 20 trillion for direct Adam. Those are estimates, not measured elapsed times.\n",
+        "why_it_matters": "Fewer steps can mean more computation if each step must run a decoder. An iteration count alone does not tell a team whether it should switch training methods.\n",
+        "our_read": "Treat Theta as a promising way to search over model weights, not yet a cheaper way to train them. Before budgeting around it, compare time and compute to the same accuracy target against tuned direct training.\n",
+        "second_order_effect": "Learning a better representation can move the cost from the number of updates to the work needed for each update.\n",
+        "watch_next": "Look for an independent matched run on unseen model families that reports accuracy, elapsed time and total compute, with decoder overhead and the treatment of pretraining costs made explicit.\n",
+        "limitations": [
+          "One research collaboration and a small classification benchmark; no demonstrated compute benefit for language models or training in general.",
+          "The operation estimates are approximate and scoped to the reported optimization runs; the comparison does not measure end-to-end elapsed time or include the upstream cost of pretraining Theta."
+        ],
+        "falsifiers": [
+          "A matched independent evaluation reaches the same quality with lower full-run compute and elapsed time after accounting for decoding."
+        ]
+      },
+      "note": "Bounded text observation of the authors' report. No original HTTP capture, image review, model download, reproduction or redistribution claim.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/b10949bf43dcf872dc6a9284b9016a78ae535044/docs/editorial-adoptions/2026-12-10-theta-training-steps-vs-compute.md",
+        "accepted_at": "2026-12-10T01:13:47.714492Z"
+      },
+      "recorded_at": "2026-12-10T01:14:43.446Z"
     }
   ]
 }
