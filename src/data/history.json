@@ -10591,6 +10591,97 @@
         "accepted_at": "2026-12-10T01:13:47.714492Z"
       },
       "recorded_at": "2026-12-10T01:14:43.446Z"
+    },
+    {
+      "id": "evt-gpt63-astra-cost-per-attempt-2026-12-12",
+      "record_type": "signal",
+      "record_id": "sig-gpt63-astra-cost-per-attempt-2026-12-12",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-12-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "OpenAI",
+          "title": "Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "role": "primary_product_announcement",
+          "published_at": null,
+          "retrieved_at": "2026-12-12T00:57:16.519Z",
+          "archive_url": null,
+          "lineage_id": "openai-gpt63-astra-dec11"
+        },
+        {
+          "publisher": "Artificial Analysis",
+          "title": "GPT-6.3 Astra evaluation",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "role": "primary_benchmark_report",
+          "published_at": "2026-12-11",
+          "retrieved_at": "2026-12-12T00:57:16.520Z",
+          "archive_url": null,
+          "lineage_id": "artificial-analysis-gpt63-astra-dec11"
+        }
+      ],
+      "payload": {
+        "id": "sig-gpt63-astra-cost-per-attempt-2026-12-12",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 2,
+        "source_organization_count": 2,
+        "registered_at": "2026-12-12",
+        "evidence_since": "2026-12-11",
+        "sources": [
+          {
+            "publisher": "OpenAI",
+            "title": "Introducing GPT-6.3 Astra",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "role": "primary_product_announcement",
+            "published_at": null,
+            "retrieved_at": "2026-12-12T00:57:16.519Z",
+            "archive_url": null,
+            "lineage_id": "openai-gpt63-astra-dec11"
+          },
+          {
+            "publisher": "Artificial Analysis",
+            "title": "GPT-6.3 Astra evaluation",
+            "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+            "role": "primary_benchmark_report",
+            "published_at": "2026-12-11",
+            "retrieved_at": "2026-12-12T00:57:16.520Z",
+            "archive_url": null,
+            "lineage_id": "artificial-analysis-gpt63-astra-dec11"
+          }
+        ],
+        "title": "GPT-6.3 Astra nearly matches Fable on one benchmark at lower per-task cost",
+        "summary": "On Artificial Analysis's Intelligence Index, GPT-6.3 Astra scored 64 at maximum effort, versus 65 for Claude Fable 5.2. The evaluator reports $6.13 versus $26.54 per attempted benchmark task for those configurations. Astra's AA-Omniscience hallucination rate was higher (64% versus 59%); that benchmark distinguishes wrong guesses from abstention, and the rate is not an error rate across all Index tasks.\n",
+        "why_it_matters": "The per-task figures are not token prices or costs per successful task. An aggregate score can hide differences that change how much verification or rework a team needs.\n",
+        "our_read": "OpenAI announced the rollout in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise, and availability in the API. Check access on your account. If you are comparing models, replay a small set of real tasks with the same requirements and count the cost per usable result, including verification and retries.\n",
+        "second_order_effect": "A model that is cheaper to run can still be more expensive to use if it requires more follow-up work to reach the same acceptance standard.\n",
+        "watch_next": "Look for matched tests across workflows that report usable outcomes, review time, retries and billed cost, not just an Index score.\n",
+        "limitations": [
+          "The launch describes intended rollout scope, not access on a specific account. No API call or account access tested.",
+          "One evaluator measured the comparative figures; the launch is not independent replication of those figures. No workload, chart or source artifact reproduced."
+        ],
+        "falsifiers": [
+          "In matched tests at the same acceptance standard, Astra retains its lower all-in cost after verification and retries; this weakens the concern for those workflows."
+        ]
+      },
+      "note": "Bounded text observations of the vendor launch and the evaluator's own report, without image review or capture of original HTTP bytes.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/67699385026eae7c29860841ff63d2b626b25a47/docs/editorial-adoptions/2026-12-12-gpt63-astra-cost-per-attempt.md",
+        "accepted_at": "2026-12-12T01:25:40.627300Z"
+      },
+      "recorded_at": "2026-12-12T01:27:16.235Z"
     }
   ]
 }
