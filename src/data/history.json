@@ -10682,6 +10682,117 @@
         "accepted_at": "2026-12-12T01:25:40.627300Z"
       },
       "recorded_at": "2026-12-12T01:27:16.235Z"
+    },
+    {
+      "id": "evt-lean-proof-verification-2026-12-14",
+      "record_type": "signal",
+      "record_id": "sig-lean-proof-verification-2026-12-14",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-14-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Andrew Sutherland",
+          "title": "The extended Riemann hypothesis: verification status",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "role": "primary_external_verification",
+          "published_at": null,
+          "retrieved_at": "2026-12-14T01:02:13.485Z",
+          "archive_url": null,
+          "lineage_id": "sutherland-dec12-lean-verify"
+        },
+        {
+          "publisher": "Andrew Sutherland",
+          "title": "The abc conjecture: verification status",
+          "url": "https://math.mit.edu/~drew/abc/",
+          "role": "primary_external_verification",
+          "published_at": null,
+          "retrieved_at": "2026-12-14T01:02:13.485Z",
+          "archive_url": null,
+          "lineage_id": "sutherland-dec12-lean-verify"
+        },
+        {
+          "publisher": "OpenAI",
+          "title": "December 12 formalization release PR",
+          "url": "https://github.com/openai/math/pull/8",
+          "role": "primary_release_scope",
+          "published_at": null,
+          "retrieved_at": "2026-12-14T01:02:13.485Z",
+          "archive_url": null,
+          "lineage_id": "openai-dec12-lean-release"
+        }
+      ],
+      "payload": {
+        "id": "sig-lean-proof-verification-2026-12-14",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 3,
+        "source_organization_count": 2,
+        "registered_at": "2026-12-14",
+        "evidence_since": "2026-12-12",
+        "sources": [
+          {
+            "publisher": "Andrew Sutherland",
+            "title": "The extended Riemann hypothesis: verification status",
+            "url": "https://math.mit.edu/~drew/erh/",
+            "role": "primary_external_verification",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T01:02:13.485Z",
+            "archive_url": null,
+            "lineage_id": "sutherland-dec12-lean-verify"
+          },
+          {
+            "publisher": "Andrew Sutherland",
+            "title": "The abc conjecture: verification status",
+            "url": "https://math.mit.edu/~drew/abc/",
+            "role": "primary_external_verification",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T01:02:13.485Z",
+            "archive_url": null,
+            "lineage_id": "sutherland-dec12-lean-verify"
+          },
+          {
+            "publisher": "OpenAI",
+            "title": "December 12 formalization release PR",
+            "url": "https://github.com/openai/math/pull/8",
+            "role": "primary_release_scope",
+            "published_at": null,
+            "retrieved_at": "2026-12-14T01:02:13.485Z",
+            "archive_url": null,
+            "lineage_id": "openai-dec12-lean-release"
+          }
+        ],
+        "title": "An independent Lean check separates proof validity from matching the challenge",
+        "summary": "Andrew Sutherland independently checked selected targets from OpenAI’s December 12 release with Lean, a proof checker. He reports that five targets in the Riemann hypothesis family passed the applicable checks, including the classical Riemann hypothesis as defined in Lean’s Mathlib library. Three abc challenges also passed every reported check.\n",
+        "why_it_matters": "The reported kernels accepted a separate four-term abc challenge. Comparator, which also checks whether the solution matches the formal challenge and its dependencies, rejected it: a declaration used by the challenge had the same statement but a different proof term.\n",
+        "our_read": "Report kernel acceptance and challenge matching separately. Then check that the formal statement captures the claim you care about.\n",
+        "second_order_effect": "If a workflow shows only one green or red badge, readers cannot tell whether the proof failed or whether the checker rejected a difference in how the challenge was specified.\n",
+        "watch_next": "Look for further independent checks that report those gates separately and identify exactly which formal claims and versions they verified.\n",
+        "limitations": [
+          "These are results for specified targets at commit 0a7d702ba75d, not verification of every manuscript or a determination about prize eligibility.",
+          "The two reports are from one outside verifier. OpenAI's release PR supplies scope, not independent replication. We did not run Lean."
+        ],
+        "falsifiers": [
+          "If another check of the same pinned artifacts finds a kernel failure or attributes the Comparator rejection to a different cause, revise the account of the two results."
+        ]
+      },
+      "note": "Bounded text observations of the outside verifier's reports and the producer's release PR. No source body, images, logs, or code reproduced. Canonical source hashes unavailable; image review not performed. Exact source review is not ownership approval or a publication receipt.",
+      "acceptance": {
+        "actor": "cinic0101",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/4bd8798f5d2f5a27a00de1e3d2bf3d57ad5008a6/docs/editorial-adoptions/2026-12-14-lean-proof-verification.md",
+        "accepted_at": "2026-12-14T01:14:12.817395Z"
+      },
+      "recorded_at": "2026-12-14T01:15:01.640Z"
     }
   ]
 }
