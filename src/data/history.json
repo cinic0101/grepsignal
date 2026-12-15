@@ -10793,6 +10793,97 @@
         "accepted_at": "2026-12-14T01:14:12.817395Z"
       },
       "recorded_at": "2026-12-14T01:15:01.640Z"
+    },
+    {
+      "id": "evt-skydive-interactive-computer-use-2026-12-15",
+      "record_type": "signal",
+      "record_id": "sig-skydive-interactive-computer-use-2026-12-15",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-15-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "OpenAI",
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "role": "primary_release",
+          "published_at": "2026-12-14",
+          "retrieved_at": "2026-12-15T01:06:59.163Z",
+          "archive_url": null,
+          "lineage_id": "openai-skydive-dec14"
+        },
+        {
+          "publisher": "OpenAI",
+          "title": "Using Skydive on your Mac",
+          "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+          "role": "primary_operating_limits",
+          "published_at": null,
+          "retrieved_at": "2026-12-15T01:06:59.265Z",
+          "archive_url": null,
+          "lineage_id": "openai-skydive-dec14"
+        }
+      ],
+      "payload": {
+        "id": "sig-skydive-interactive-computer-use-2026-12-15",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 2,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-15",
+        "evidence_since": "2026-12-14",
+        "sources": [
+          {
+            "publisher": "OpenAI",
+            "title": "Meet Skydive",
+            "url": "https://openai.com/index/meet-skydive/",
+            "role": "primary_release",
+            "published_at": "2026-12-14",
+            "retrieved_at": "2026-12-15T01:06:59.163Z",
+            "archive_url": null,
+            "lineage_id": "openai-skydive-dec14"
+          },
+          {
+            "publisher": "OpenAI",
+            "title": "Using Skydive on your Mac",
+            "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+            "role": "primary_operating_limits",
+            "published_at": null,
+            "retrieved_at": "2026-12-15T01:06:59.265Z",
+            "archive_url": null,
+            "lineage_id": "openai-skydive-dec14"
+          }
+        ],
+        "title": "Skydive makes desktop computer use interactive, but pausing is not stopping",
+        "summary": "OpenAI began rolling out Skydive on macOS for eligible Pro and Business Premium users. Instead of asking for a fresh screenshot between actions, it streams the desktop to the model while it works, so a person can redirect it mid-task. OpenAI reports roughly two minutes per task versus eleven in its own OSWorld 2.1 comparison against the prior interface running the same model, with similar reported accuracy.\n",
+        "why_it_matters": "Faster clicks are useful only if the person can intervene in time. OpenAI's instructions distinguish moving the mouse, which may pause input while some actions continue and let the agent resume, from using Stop to end the task. Listening also draws from the same included usage as ChatGPT Work and Codex.\n",
+        "our_read": "Evaluate real-time desktop assistance on a disposable task. Measure how quickly the user can intervene, whether work resumes, and how long it takes to get a verified result, not just how fast the cursor moves.\n",
+        "second_order_effect": "As interaction speeds up, interface design determines how much time people have to notice and correct a mistake. A visible cursor is not an approval gate.\n",
+        "watch_next": "Look for independent matched tests of completion, intervention, and usage across realistic app delays.\n",
+        "limitations": [
+          "Both sources are OpenAI documentation. The benchmark is producer-reported, not a comparison with DeepSeek or a guarantee for an individual account or app.",
+          "We did not run Skydive, verify account access, or test its stop behavior and safety controls."
+        ],
+        "falsifiers": [
+          "Revise the intervention distinction if observed stop and pause behavior or current official operating instructions materially contradict it."
+        ]
+      },
+      "note": "Bounded first-party text observations. Canonical source hashes unavailable; images and demo not reviewed. No source bodies, logs or assets reproduced. Owner adopted this exact proposal for a public draft; this is not a publication receipt.",
+      "recorded_at": "2026-12-15T01:36:01.474Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/15bdb41ec09ca5e7121c3e1ae939b8175520f0e7/docs/editorial-adoptions/2026-12-15-skydive.md",
+        "accepted_at": "2026-12-15T01:35:13.259362Z"
+      }
     }
   ]
 }
