@@ -10884,6 +10884,75 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/15bdb41ec09ca5e7121c3e1ae939b8175520f0e7/docs/editorial-adoptions/2026-12-15-skydive.md",
         "accepted_at": "2026-12-15T01:35:13.259362Z"
       }
+    },
+    {
+      "id": "evt-go-contributor-review-2026-12-16",
+      "record_type": "signal",
+      "record_id": "sig-go-contributor-review-2026-12-16",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-16-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "The Go team",
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
+          "role": "primary_policy_and_reported_metrics",
+          "published_at": "2026-12-14",
+          "retrieved_at": "2026-12-16T01:04:08.115Z",
+          "archive_url": null,
+          "lineage_id": "go-dec14-contributor-policy"
+        }
+      ],
+      "payload": {
+        "id": "sig-go-contributor-review-2026-12-16",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-16",
+        "evidence_since": "2026-12-14",
+        "sources": [
+          {
+            "publisher": "The Go team",
+            "title": "Go Contributions in the LLM Era",
+            "url": "https://go.dev/blog/llm-era",
+            "role": "primary_policy_and_reported_metrics",
+            "published_at": "2026-12-14",
+            "retrieved_at": "2026-12-16T01:04:08.115Z",
+            "archive_url": null,
+            "lineage_id": "go-dec14-contributor-policy"
+          }
+        ],
+        "title": "Go puts self-review before maintainer review",
+        "summary": "The Go project now expects contributors to check and understand what they submit before asking maintainers to review it. That applies to code and bug reports regardless of how they were written. AI assistance is not banned; a human contributor is responsible for the submission, and maintainers may close work that does not meet the expectations without reviewing it.\n",
+        "why_it_matters": "The team reports that its incoming change submissions more than doubled over three months compared with the same period a year earlier. Submissions from its defined casual-contributor group tripled while the share that landed fell to 30%. The figures show the project's intake and acceptance changed; they do not isolate AI use or measure maintainer hours.\n",
+        "our_read": "Before requesting review, be ready to explain the change in your own words and, for a bug fix, distinguish observed user impact from a hypothetical issue. A clearly labeled work-in-progress can still be useful when asking for direction.\n",
+        "watch_next": "Look for comparable post-policy counts and review wait times, including effects on legitimate first-time contributors.\n",
+        "limitations": [
+          "Only the Go team's policy announcement and self-reported project counts were used; enforcement and effects were not measured independently."
+        ],
+        "falsifiers": [
+          "Revise the policy account if Go changes its contributor expectations; revise the workload interpretation if comparable measurements do not support it."
+        ]
+      },
+      "note": "Bounded publisher text observation only. Source hash unavailable; images not reviewed. No copied bodies, assets, or editorial adoption.",
+      "recorded_at": "2026-12-16T01:18:30.112Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/721601467dfe57b15666cdb369e15354954094d9/docs/editorial-adoptions/2026-12-16-go-contributor-review.md",
+        "accepted_at": "2026-12-16T01:17:39.340086Z"
+      }
     }
   ]
 }
