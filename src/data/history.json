@@ -10953,6 +10953,73 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/721601467dfe57b15666cdb369e15354954094d9/docs/editorial-adoptions/2026-12-16-go-contributor-review.md",
         "accepted_at": "2026-12-16T01:17:39.340086Z"
       }
+    },
+    {
+      "id": "evt-chatgpt-intelligent-ui-2026-12-19",
+      "record_type": "signal",
+      "record_id": "sig-chatgpt-intelligent-ui-2026-12-19",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-19-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "OpenAI (Andrew Chen and Ethan Kay)",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+          "role": "primary_engineering_description",
+          "published_at": "2026-12-18",
+          "retrieved_at": "2026-12-19T00:57:27.145Z",
+          "archive_url": null,
+          "lineage_id": "openai-intelligent-ui-architecture-20261218"
+        }
+      ],
+      "payload": {
+        "id": "sig-chatgpt-intelligent-ui-2026-12-19",
+        "type": "platform_shift",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-19",
+        "evidence_since": "2026-12-18",
+        "sources": [
+          {
+            "publisher": "OpenAI (Andrew Chen and Ethan Kay)",
+            "title": "How we built Intelligent UI in ChatGPT",
+            "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+            "role": "primary_engineering_description",
+            "published_at": "2026-12-18",
+            "retrieved_at": "2026-12-19T00:57:27.145Z",
+            "archive_url": null,
+            "lineage_id": "openai-intelligent-ui-architecture-20261218"
+          }
+        ],
+        "title": "How ChatGPT runs interactive answers",
+        "summary": "In a December 18 engineering post, OpenAI describes how ChatGPT turns some answers into interactive interfaces. For its standard interactive format, the server compiles the response into JavaScript, an isolated client runtime runs that program, and platform-native renderers draw the resulting interface. OpenAI also documents an inline HTML escape hatch for some answers. The program can request actions through a limited API.",
+        "why_it_matters": "The useful distinction for builders: validating generated markup and deciding what generated code is allowed to do are separate jobs.",
+        "limitations": [
+          "The post describes OpenAI’s design; it does not independently verify the sandbox, learning outcomes, or a safe drop-in recipe for other apps."
+        ],
+        "falsifiers": [
+          "Revise the architecture description if OpenAI corrects or supersedes the compiler, runtime, or rendering path described in the post."
+        ]
+      },
+      "note": "Bounded primary text observation, original synthesis only. Distinct from the October rollout Signal: this covers the engineering path, not availability. No images or code samples reproduced, and no firsthand product test or deployment receipt.",
+      "recorded_at": "2026-12-19T01:24:59.201Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/c71d4b5319bd1de73265d9cb290d38f76fb3db8d/docs/editorial-adoptions/2026-12-19-chatgpt-intelligent-ui.md",
+        "accepted_at": "2026-12-19T01:23:26Z"
+      }
     }
   ]
 }
