@@ -11020,6 +11020,73 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/c71d4b5319bd1de73265d9cb290d38f76fb3db8d/docs/editorial-adoptions/2026-12-19-chatgpt-intelligent-ui.md",
         "accepted_at": "2026-12-19T01:23:26Z"
       }
+    },
+    {
+      "id": "evt-spannercg-code-graph-retrieval-2026-12-20",
+      "record_type": "signal",
+      "record_id": "sig-spannercg-code-graph-retrieval-2026-12-20",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "proposal": {
+        "actor_type": "model",
+        "provider": "OpenAI",
+        "model_id": null,
+        "model_version": null,
+        "cycle_id": "cycle-2026-12-20-markdown-001",
+        "run_id": null,
+        "role": "daily_synthesis"
+      },
+      "evidence": [
+        {
+          "publisher": "Google Cloud (Charlie Qian and Piyush Mathur)",
+          "title": "Cut AI coding agent token costs with code graphs on Spanner",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "role": "primary_vendor_engineering_and_internal_benchmark",
+          "published_at": "2026-12-19",
+          "retrieved_at": "2026-12-20T01:03:06.512Z",
+          "archive_url": null,
+          "lineage_id": "google-cloud-spannercg-2026-12-19"
+        }
+      ],
+      "payload": {
+        "id": "sig-spannercg-code-graph-retrieval-2026-12-20",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-20",
+        "evidence_since": "2026-12-19",
+        "sources": [
+          {
+            "publisher": "Google Cloud (Charlie Qian and Piyush Mathur)",
+            "title": "Cut AI coding agent token costs with code graphs on Spanner",
+            "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+            "role": "primary_vendor_engineering_and_internal_benchmark",
+            "published_at": "2026-12-19",
+            "retrieved_at": "2026-12-20T01:03:06.512Z",
+            "archive_url": null,
+            "lineage_id": "google-cloud-spannercg-2026-12-19"
+          }
+        ],
+        "title": "Google tests code-graph retrieval for coding agents",
+        "summary": "Google introduced SpannerCG, an open-source tool that indexes a repository into a code graph hosted on Spanner. A coding agent can query relationships such as where a function is called instead of opening many files to find those links. In Google’s internal comparisons on open-source repositories, the largest reported reductions were 50% in tokens and 65% in tool calls. Those are upper bounds from the reported tests, not expected savings for every repository.",
+        "why_it_matters": "Try this where agents spend much of a task finding their way around a large repository. Compare completed tasks of equal quality, and include the time and cost of building, refreshing and serving the index; the reported token and tool-call reductions do not establish lower total cost.",
+        "limitations": [
+          "Those are upper bounds from the reported tests, not expected savings for every repository."
+        ],
+        "falsifiers": [
+          "A matched trial that finds no lower total cost for completed tasks of equal quality, after including index costs, would not support adopting the tool for cost savings in that setting."
+        ]
+      },
+      "note": "Bounded primary text observation and original synthesis. Internal benchmark maxima only, not independent replication or a total-cost comparison. No coverage, Thread, prediction, or publication receipt change.",
+      "recorded_at": "2026-12-20T03:31:55.278Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/79b4ee6d1ff1085484a739ac47de39dd635f0d88/docs/editorial-adoptions/2026-12-20-spannercg-code-graph.md",
+        "accepted_at": "2026-12-20T03:29:47.538Z"
+      }
     }
   ]
 }
