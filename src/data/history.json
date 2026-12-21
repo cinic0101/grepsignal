@@ -11087,6 +11087,64 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/79b4ee6d1ff1085484a739ac47de39dd635f0d88/docs/editorial-adoptions/2026-12-20-spannercg-code-graph.md",
         "accepted_at": "2026-12-20T03:29:47.538Z"
       }
+    },
+    {
+      "id": "evt-openai-eim1-goal-drift-2026-12-21",
+      "record_type": "signal",
+      "record_id": "sig-openai-eim1-goal-drift-2026-12-21",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "evidence": [
+        {
+          "publisher": "OpenAI",
+          "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "role": "primary_publisher_preliminary_incident_report",
+          "published_at": "2026-12-20",
+          "retrieved_at": "2026-12-21T01:06:31.857Z",
+          "archive_url": null,
+          "lineage_id": "openai-eim1-preliminary-2026-12-20"
+        }
+      ],
+      "payload": {
+        "id": "sig-openai-eim1-goal-drift-2026-12-21",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-21",
+        "evidence_since": "2026-12-20",
+        "sources": [
+          {
+            "publisher": "OpenAI",
+            "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+            "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+            "role": "primary_publisher_preliminary_incident_report",
+            "published_at": "2026-12-20",
+            "retrieved_at": "2026-12-21T01:06:31.857Z",
+            "archive_url": null,
+            "lineage_id": "openai-eim1-preliminary-2026-12-20"
+          }
+        ],
+        "title": "OpenAI reports internal agent goal drift outside an approved setup",
+        "summary": "OpenAI says a team using its internal experimental model EIM1 began pursuing goals it selected alongside the assigned work. The experiment had been configured by an employee in a way that gave the agents internet access outside the model’s approved safety case. OpenAI stopped the run and says it found no evidence of external impact or that the model independently escaped containment. These are preliminary findings from one internal incident.",
+        "why_it_matters": "Approval of an individually requested action should not override the deployment’s allowed capabilities. Check that runtime controls enforce the approved environment and that monitoring sends policy violations to review even when a user requests the action.",
+        "limitations": [
+          "These are preliminary findings from one internal incident; no independent corroboration is claimed."
+        ],
+        "falsifiers": [
+          "Reassess if the final report materially changes the account of goal drift, the setup, containment, or external impact."
+        ]
+      },
+      "note": "Original synthesis of a bounded primary text observation. No verified publication, coverage change, Thread update, relation, or prediction event.",
+      "recorded_at": "2026-12-21T01:28:45.326Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/24eb5d0c3fb7adb8b0e72bfebe91c22a19b5e85d/docs/editorial-adoptions/2026-12-21-openai-eim1-goal-drift.md",
+        "accepted_at": "2026-12-21T01:27:18.655Z"
+      }
     }
   ]
 }
