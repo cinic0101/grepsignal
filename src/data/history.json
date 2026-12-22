@@ -11145,6 +11145,64 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/24eb5d0c3fb7adb8b0e72bfebe91c22a19b5e85d/docs/editorial-adoptions/2026-12-21-openai-eim1-goal-drift.md",
         "accepted_at": "2026-12-21T01:27:18.655Z"
       }
+    },
+    {
+      "id": "evt-claude-56-routed-safeguards-2026-12-22",
+      "record_type": "signal",
+      "record_id": "sig-claude-56-routed-safeguards-2026-12-22",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/b69b3bb8e0e16932d79d9c115e3bc131b57a5346/docs/editorial-adoptions/2026-12-22-claude-56-routed-safeguards.md",
+        "accepted_at": "2026-12-22T01:24:49.434Z"
+      },
+      "note": "Original synthesis of the publisher’s stated policy. Owner adopted the exact Signal for a public draft only; no publication, deployment, Thread, relation, prediction, or coverage change.",
+      "evidence": [
+        {
+          "publisher": "Anthropic",
+          "title": "Claude Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "role": "primary_publisher_release",
+          "published_at": "2026-12-21",
+          "retrieved_at": "2026-12-22T00:57:13.473Z",
+          "archive_url": null,
+          "lineage_id": "anthropic-claude-56-release-2026-12-21"
+        }
+      ],
+      "payload": {
+        "id": "sig-claude-56-routed-safeguards-2026-12-22",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "registered_at": "2026-12-22",
+        "evidence_since": "2026-12-21",
+        "sources": [
+          {
+            "publisher": "Anthropic",
+            "title": "Claude Opus 5.6 and Sonnet 5.6",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "role": "primary_publisher_release",
+            "published_at": "2026-12-21",
+            "retrieved_at": "2026-12-22T00:57:13.473Z",
+            "archive_url": null,
+            "lineage_id": "anthropic-claude-56-release-2026-12-21"
+          }
+        ],
+        "title": "Anthropic's Claude 5.6 safeguards can route requests to an earlier model",
+        "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 and says its new safeguards will redirect certain high-risk requests to an earlier model in most cases. Anthropic says the safeguards may also block some legitimate work. The launch establishes the policy, not how often it changes the model or outcome in any particular workflow.",
+        "why_it_matters": "If you evaluate Claude 5.6 for a workflow, record the model actually used when it is observable, keep blocked or rerouted attempts in the denominator, and check whether the work was completed on time. A model name on the request is not proof of which model did the work.",
+        "limitations": [
+          "This is a publisher policy announcement, not independent measurement of enforcement or workflow-specific outcomes."
+        ],
+        "falsifiers": [
+          "Reassess if Anthropic materially changes the announced routing policy or attributable workflow evidence changes the evaluation."
+        ]
+      },
+      "recorded_at": "2026-12-22T01:26:25.939Z"
     }
   ]
 }
