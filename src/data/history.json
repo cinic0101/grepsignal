@@ -11203,6 +11203,122 @@
         ]
       },
       "recorded_at": "2026-12-22T01:26:25.939Z"
+    },
+    {
+      "id": "evt-openrouter-verified-zdr-2026-12-23",
+      "record_type": "signal",
+      "record_id": "sig-openrouter-verified-zdr-2026-12-23",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-openrouter-verified-zdr-2026-12-23",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-21",
+        "sources": [
+          {
+            "publisher": "OpenRouter / Abhinav Pola",
+            "title": "Introducing Verified ZDR",
+            "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+            "role": "primary_publisher_release",
+            "published_at": "2026-12-21",
+            "retrieved_at": "2026-12-23T01:04:37.561Z",
+            "archive_url": null,
+            "lineage_id": "openrouter-verified-zdr-2026-12-21"
+          }
+        ],
+        "title": "OpenRouter's Verified ZDR distinguishes retention assurances by endpoint",
+        "summary": "OpenRouter introduced a routing option for endpoints meeting its Verified Zero Data Retention requirements. Its announcement describes two qualifying paths: quarterly independent audits against OpenRouter's retention definition, or Stripe’s vendor security assessment for major cloud platforms and first-party labs. Both receive ongoing tests; possible safety-retention exceptions are a separate setting.",
+        "why_it_matters": "A badge can narrow routing choices, but it is not evidence that every endpoint had the same audit or that the entire application keeps no data. Check the endpoint's actual qualification path, permitted exceptions, gateway logging and fallback policy before using it for sensitive workloads.",
+        "registered_at": "2026-12-23",
+        "limitations": [
+          "Publisher-described qualification and routing policy; not the audit evidence for every endpoint or independently verified application-wide retention behavior."
+        ],
+        "falsifiers": [
+          "Reassess if published qualification or safety-retention rules materially change, or evidence shows a different endpoint routing or retention outcome."
+        ]
+      },
+      "evidence": [
+        {
+          "publisher": "OpenRouter / Abhinav Pola",
+          "title": "Introducing Verified ZDR",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "role": "primary_publisher_release",
+          "published_at": "2026-12-21",
+          "retrieved_at": "2026-12-23T01:04:37.561Z",
+          "archive_url": null,
+          "lineage_id": "openrouter-verified-zdr-2026-12-21"
+        }
+      ],
+      "note": "Original synthesis of a bounded primary text observation. Owner adopted the exact two Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-23T01:39:21.607Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/bdeefdbeb1892ccdedfa3575ed30cf8dedf1024b/docs/editorial-adoptions/2026-12-23-retention-safety-cases.md",
+        "accepted_at": "2026-12-23T01:37:46.100Z"
+      }
+    },
+    {
+      "id": "evt-openai-safety-case-gating-2026-12-23",
+      "record_type": "signal",
+      "record_id": "sig-openai-safety-case-gating-2026-12-23",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-openai-safety-case-gating-2026-12-23",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-22",
+        "sources": [
+          {
+            "publisher": "OpenAI",
+            "title": "An update on OpenAI’s approach to safety cases",
+            "url": "https://openai.com/index/openai-safety-cases-update/",
+            "role": "primary_publisher_release",
+            "published_at": "2026-12-22",
+            "retrieved_at": "2026-12-23T01:04:37.561Z",
+            "archive_url": null,
+            "lineage_id": "openai-safety-case-gating-2026-12-22"
+          }
+        ],
+        "title": "OpenAI says research inference jobs now require an approved safety case",
+        "summary": "OpenAI reports that its research inference jobs must have a prior approved safety case, a documented assessment of model behavior, containment and monitoring. Its Control Room links the workload to its approval. For one internal training run, failures to establish that monitoring was functioning required model output to stop. The company reports at least 41 output pauses in its mainline frontier reinforcement learning and post-training runs from September through November, mostly involving failures of monitoring or other controls rather than investigations of model behavior.",
+        "why_it_matters": "Treat permission to start and the ability to continue safely as separate decisions. Test what happens when monitoring becomes unavailable, not just when the model triggers an alert. The report does not establish independent effectiveness or a universal pause rule across products.",
+        "registered_at": "2026-12-23",
+        "limitations": [
+          "Publisher report about internal research inference workloads and a specific training run; not an independent effectiveness measurement or universal product pause rule."
+        ],
+        "falsifiers": [
+          "Reassess if OpenAI materially changes its reported workload approval or monitoring-stop policy, or independent evidence changes the assessment."
+        ]
+      },
+      "evidence": [
+        {
+          "publisher": "OpenAI",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update/",
+          "role": "primary_publisher_release",
+          "published_at": "2026-12-22",
+          "retrieved_at": "2026-12-23T01:04:37.561Z",
+          "archive_url": null,
+          "lineage_id": "openai-safety-case-gating-2026-12-22"
+        }
+      ],
+      "note": "Original synthesis of a bounded primary text observation. Owner adopted the exact two Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-23T01:39:21.609Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/bdeefdbeb1892ccdedfa3575ed30cf8dedf1024b/docs/editorial-adoptions/2026-12-23-retention-safety-cases.md",
+        "accepted_at": "2026-12-23T01:37:46.100Z"
+      }
     }
   ]
 }
