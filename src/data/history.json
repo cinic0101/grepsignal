@@ -11319,6 +11319,200 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/bdeefdbeb1892ccdedfa3575ed30cf8dedf1024b/docs/editorial-adoptions/2026-12-23-retention-safety-cases.md",
         "accepted_at": "2026-12-23T01:37:46.100Z"
       }
+    },
+    {
+      "id": "evt-metr-agent-control-assessment-2026-12-24",
+      "record_type": "signal",
+      "record_id": "sig-metr-agent-control-assessment-2026-12-24",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-metr-agent-control-assessment-2026-12-24",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 2,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-22",
+        "sources": [
+          {
+            "publisher": "METR",
+            "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+            "role": "independent_assessment",
+            "published_at": "2026-12-22",
+            "retrieved_at": "2026-12-24T01:07:05.461Z",
+            "archive_url": null,
+            "lineage_id": "metr-anthropic-embedded-assessment-2026-12-22"
+          },
+          {
+            "publisher": "METR",
+            "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+            "role": "independent_assessment",
+            "published_at": "2026-12-22",
+            "retrieved_at": "2026-12-24T01:07:05.461Z",
+            "archive_url": null,
+            "lineage_id": "metr-anthropic-embedded-assessment-2026-12-22"
+          }
+        ],
+        "title": "Independent assessment separates agent-control gaps from model motivation.",
+        "summary": "METR’s December 22 assessment of Anthropic’s internal agent controls found weaknesses in preventive action checks and after-the-fact monitoring during its October–December embedded evaluation. The evaluators considered serious unnoticed interference plausible if an agent were motivated, but did not test whether an agent could complete the entire chain. A parallel METR alignment report found concerning behavior and uncertainty about whether models would pursue severe interference in realistic settings; it did not establish that a malicious takeover occurred. The alignment study primarily covers earlier internal models, not the newest frontier release.",
+        "why_it_matters": "A monitor can be functioning without providing sufficient containment. Evaluate preventive boundaries, detection coverage, and the evidence of model intent separately; do not treat a safety policy, a successful alert, or the absence of observed incidents as proof of all three.",
+        "registered_at": "2026-12-24",
+        "limitations": [
+          "Embedded assessment of earlier internal controls and model behavior; conditional concern, no full-chain evaluation or actual malicious takeover, and the parallel reports share one assessment organization."
+        ],
+        "falsifiers": [
+          "Reassess if independent follow-up verifies materially changed containment or alignment evidence under comparable conditions."
+        ]
+      },
+      "evidence": [
+        {
+          "publisher": "METR",
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "role": "independent_assessment",
+          "published_at": "2026-12-22",
+          "retrieved_at": "2026-12-24T01:07:05.461Z",
+          "archive_url": null,
+          "lineage_id": "metr-anthropic-embedded-assessment-2026-12-22"
+        },
+        {
+          "publisher": "METR",
+          "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "role": "independent_assessment",
+          "published_at": "2026-12-22",
+          "retrieved_at": "2026-12-24T01:07:05.461Z",
+          "archive_url": null,
+          "lineage_id": "metr-anthropic-embedded-assessment-2026-12-22"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted the three exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-24T01:18:47.127Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0dd5aecffa2878a1296947102900c8f8c46667a5/docs/editorial-adoptions/2026-12-24-metr-decision-scanner.md",
+        "accepted_at": "2026-12-24T01:16:52.429Z"
+      }
+    },
+    {
+      "id": "evt-baseten-decision-state-reuse-2026-12-24",
+      "record_type": "signal",
+      "record_id": "sig-baseten-decision-state-reuse-2026-12-24",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-baseten-decision-state-reuse-2026-12-24",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-23",
+        "sources": [
+          {
+            "publisher": "Baseten / Philip Kiely, Michael Feil",
+            "title": "Inference engineering for decision models",
+            "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+            "role": "primary_provider_implementation",
+            "published_at": "2026-12-23",
+            "retrieved_at": "2026-12-24T01:07:05.461Z",
+            "archive_url": null,
+            "lineage_id": "baseten-decision-inference-2026-12-23"
+          }
+        ],
+        "title": "Decision-model serving shifts reuse from cross-request prefixes to shared state.",
+        "summary": "Baseten describes decision models that return choice probabilities directly after processing the input, without autoregressive token generation. In its block-bidirectional architecture, the shared state must be processed again across requests rather than using ordinary causal-prefix caching. Multiple questions about the same state can instead share that state computation inside one request.",
+        "why_it_matters": "This changes what makes a decision endpoint economical: group independent questions about unchanged state, measure cost and latency per correct decision, and compare with sequential generation under matched accuracy and workload. The provider’s architecture description is not a controlled comparison or proof of a universal cost advantage.",
+        "registered_at": "2026-12-24",
+        "limitations": [
+          "Provider-described architecture, not a controlled comparison of cost, latency or accuracy across model or request variants."
+        ],
+        "falsifiers": [
+          "Reassess if reproducible comparative measurements show different reuse or cost per correct decision under matched workloads."
+        ]
+      },
+      "evidence": [
+        {
+          "publisher": "Baseten / Philip Kiely, Michael Feil",
+          "title": "Inference engineering for decision models",
+          "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+          "role": "primary_provider_implementation",
+          "published_at": "2026-12-23",
+          "retrieved_at": "2026-12-24T01:07:05.461Z",
+          "archive_url": null,
+          "lineage_id": "baseten-decision-inference-2026-12-23"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted the three exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-24T01:18:47.130Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0dd5aecffa2878a1296947102900c8f8c46667a5/docs/editorial-adoptions/2026-12-24-metr-decision-scanner.md",
+        "accepted_at": "2026-12-24T01:16:52.429Z"
+      }
+    },
+    {
+      "id": "evt-oss-scanner-repair-2026-12-24",
+      "record_type": "signal",
+      "record_id": "sig-oss-scanner-repair-2026-12-24",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-oss-scanner-repair-2026-12-24",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-22",
+        "sources": [
+          {
+            "publisher": "Anthropic / Frontier Red Team",
+            "title": "OSS Scanner: Early results and updates",
+            "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+            "role": "primary_publisher_report",
+            "published_at": "2026-12-22",
+            "retrieved_at": "2026-12-24T01:07:05.461Z",
+            "archive_url": null,
+            "lineage_id": "anthropic-oss-scanner-2026-12-22"
+          }
+        ],
+        "title": "Open-source vulnerability reports outnumber reported repairs",
+        "summary": "Anthropic reports that its opt-in OSS Scanner had sent 85,077 reports as of December 15, with 21,337 issues patched; 4,378 of 12,253 reports rated high or critical were patched. Reports with a suggested patch were more likely to be fixed within two weeks than those without one in the same packet, but the company notes that easier findings may be more likely to get a patch.",
+        "why_it_matters": "Track the route from finding to maintainer-accepted repair, not just scanner volume. These are provider-reported results for enrolled projects, not an independently measured causal effect or evidence that all repositories become safer.",
+        "registered_at": "2026-12-24",
+        "limitations": [
+          "Provider-reported cumulative counts and observed association in self-selected projects; no causal inference, independent patch validation, or net vulnerability trend."
+        ],
+        "falsifiers": [
+          "Reassess on independent longitudinal repair validation or comparable cohorts controlling for severity, age and issue difficulty."
+        ]
+      },
+      "evidence": [
+        {
+          "publisher": "Anthropic / Frontier Red Team",
+          "title": "OSS Scanner: Early results and updates",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "role": "primary_publisher_report",
+          "published_at": "2026-12-22",
+          "retrieved_at": "2026-12-24T01:07:05.461Z",
+          "archive_url": null,
+          "lineage_id": "anthropic-oss-scanner-2026-12-22"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted the three exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-24T01:18:47.133Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0dd5aecffa2878a1296947102900c8f8c46667a5/docs/editorial-adoptions/2026-12-24-metr-decision-scanner.md",
+        "accepted_at": "2026-12-24T01:16:52.429Z"
+      }
     }
   ]
 }
