@@ -11513,6 +11513,180 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/0dd5aecffa2878a1296947102900c8f8c46667a5/docs/editorial-adoptions/2026-12-24-metr-decision-scanner.md",
         "accepted_at": "2026-12-24T01:16:52.429Z"
       }
+    },
+    {
+      "id": "evt-devin-session-outcomes-2026-12-25",
+      "record_type": "signal",
+      "record_id": "sig-devin-session-outcomes-2026-12-25",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-devin-session-outcomes-2026-12-25",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-17",
+        "sources": [
+          {
+            "publisher": "Cognition",
+            "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+            "url": "https://devin.ai/blog/neon-vs-opus",
+            "role": "primary_provider_evaluation",
+            "published_at": "2026-12-17",
+            "retrieved_at": "2026-12-25T01:05:17.040Z",
+            "archive_url": null,
+            "lineage_id": "cognition-devin-neon-opus-20261217"
+          }
+        ],
+        "falsifiers": [
+          "Compare matched model/harness tasks, predeclared acceptance and scope metrics, stable randomized allocation and independent review."
+        ],
+        "limitations": [
+          "Provider report on selected non-enterprise sessions; initial random allocation later adjusted; mixed automated judges and metadata; no independent causal or universal quality conclusion."
+        ],
+        "title": "Coding-agent session outcomes can diverge despite similar coding benchmarks.",
+        "summary": "Cognition reports that routing a portion of non-enterprise Devin sessions from Opus 5.5 to Gemini 4 Neon was associated with 4.8% more completed sessions and 22.1% fewer scope-overreach complaints, relative to Opus. Assignment was initially random, then adjusted, and some quality measures used an LLM judge. Once a PR was opened, the merge rate was similar. A replayed merge-permission example changed when the harness made its rule explicit for both models.",
+        "why_it_matters": "Measure task completion, scope violations, blockers and authorization alongside coding tests; a model-specific interaction difference may be narrowed by explicit harness design. This provider report does not isolate universal model superiority.",
+        "registered_at": "2026-12-25"
+      },
+      "evidence": [
+        {
+          "publisher": "Cognition",
+          "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "role": "primary_provider_evaluation",
+          "published_at": "2026-12-17",
+          "retrieved_at": "2026-12-25T01:05:17.040Z",
+          "archive_url": null,
+          "lineage_id": "cognition-devin-neon-opus-20261217"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted the three exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-25T02:52:14.447Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0b844a5b032b7400ac63c45dd204155fe4c2c6d8/docs/editorial-adoptions/2026-12-25-session-compression-interaction.md",
+        "accepted_at": "2026-12-25T02:50:32.502Z"
+      }
+    },
+    {
+      "id": "evt-neutrino-compression-task-loss-2026-12-25",
+      "record_type": "signal",
+      "record_id": "sig-neutrino-compression-task-loss-2026-12-25",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-neutrino-compression-task-loss-2026-12-25",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12",
+        "sources": [
+          {
+            "publisher": "Fermion Research",
+            "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+            "url": "https://www.fermionresearch.com/research/neutrino-2/",
+            "role": "primary_developer_evaluation",
+            "published_at": null,
+            "retrieved_at": "2026-12-25T01:05:17.040Z",
+            "archive_url": null,
+            "lineage_id": "fermion-neutrino2-release"
+          }
+        ],
+        "falsifiers": [
+          "Reassess with an independent same-workload exact-artifact comparison showing acceptable task-specific quality, memory and runtime performance."
+        ],
+        "limitations": [
+          "Developer-run benchmark comparisons, no independently inspected weight/license file, no proof of target hardware fit or independent price/capability tuple. Published date not visible; evidence month denotes observation, not release date."
+        ],
+        "title": "Compressed looped reasoning shows why average retention can mask domain losses.",
+        "summary": "Fermion reports a 4.8 GB compression of Thinking Machines’ Inkling-2-Mini versus its 19.5 GB official release. Its nine-benchmark mean was 86.97% versus 88.01%, but GPQA-Diamond was 78.79% versus 85.61%; some other tasks matched or exceeded the reference. The reported results are developer-run, not an independent replication; the published weight license also requires a commercial license for larger companies.",
+        "why_it_matters": "Weight size and aggregate retention are insufficient for a local deployment choice: test the actual required task mix, context, memory and accepted output under the same runtime and hardware. The report does not establish independently measured API cost or forecast qualification.",
+        "registered_at": "2026-12-25"
+      },
+      "evidence": [
+        {
+          "publisher": "Fermion Research",
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "role": "primary_developer_evaluation",
+          "published_at": null,
+          "retrieved_at": "2026-12-25T01:05:17.040Z",
+          "archive_url": null,
+          "lineage_id": "fermion-neutrino2-release"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted the three exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-25T02:52:14.450Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0b844a5b032b7400ac63c45dd204155fe4c2c6d8/docs/editorial-adoptions/2026-12-25-session-compression-interaction.md",
+        "accepted_at": "2026-12-25T02:50:32.502Z"
+      }
+    },
+    {
+      "id": "evt-inkling-parallel-interaction-2026-12-25",
+      "record_type": "signal",
+      "record_id": "sig-inkling-parallel-interaction-2026-12-25",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-inkling-parallel-interaction-2026-12-25",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-17",
+        "sources": [
+          {
+            "publisher": "Thinking Machines Lab",
+            "title": "Introducing Inkling Interaction",
+            "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+            "role": "primary_vendor_announcement",
+            "published_at": "2026-12-17",
+            "retrieved_at": "2026-12-25T01:06:42.954Z",
+            "archive_url": null,
+            "lineage_id": "thinking-machines-inkling-interaction-20261217"
+          }
+        ],
+        "falsifiers": [
+          "Reassess using a matched interactive task with new contradictory input during a parallel tool operation; score accurate interventions, correct final work and latency under stated frame rate and backend."
+        ],
+        "limitations": [
+          "Vendor architecture, demonstrations and attributed benchmark figures; selected partner API preview, US adult-only playground with other access limits, no measured sign-language accuracy or independent matched task completion."
+        ],
+        "title": "Real-time interaction can delegate work without stopping the conversation.",
+        "summary": "Thinking Machines describes Inkling Interaction as a continuous audio/video model that can fork agentic work into parallel streams and return results to the conversation. The company says complicated dependent tool chains still benefit from a backend model, and the playground processes video at one frame per second; its API preview for selected partners supports higher rates. Access and reported demonstrations do not establish reliable task completion or sign-language accuracy.",
+        "why_it_matters": "Evaluate useful interventions and finished tasks while the scene changes, not just first-audio latency; frame coverage, stalled or stale background work and the cost of both streams matter. This describes vendor architecture and staged access; reported benchmarks do not establish those specific outcomes.",
+        "registered_at": "2026-12-25"
+      },
+      "evidence": [
+        {
+          "publisher": "Thinking Machines Lab",
+          "title": "Introducing Inkling Interaction",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "role": "primary_vendor_announcement",
+          "published_at": "2026-12-17",
+          "retrieved_at": "2026-12-25T01:06:42.954Z",
+          "archive_url": null,
+          "lineage_id": "thinking-machines-inkling-interaction-20261217"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted the three exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-25T02:52:14.453Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0b844a5b032b7400ac63c45dd204155fe4c2c6d8/docs/editorial-adoptions/2026-12-25-session-compression-interaction.md",
+        "accepted_at": "2026-12-25T02:50:32.502Z"
+      }
     }
   ]
 }
