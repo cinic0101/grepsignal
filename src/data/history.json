@@ -11687,6 +11687,122 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/0b844a5b032b7400ac63c45dd204155fe4c2c6d8/docs/editorial-adoptions/2026-12-25-session-compression-interaction.md",
         "accepted_at": "2026-12-25T02:50:32.502Z"
       }
+    },
+    {
+      "id": "evt-google-shared-semantic-contracts-2026-12-26",
+      "record_type": "signal",
+      "record_id": "sig-google-shared-semantic-contracts-2026-12-26",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-google-shared-semantic-contracts-2026-12-26",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-22",
+        "sources": [
+          {
+            "publisher": "Google / Nick Roan and Nestor Trejo Gimenez",
+            "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+            "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+            "role": "primary_provider_case_report",
+            "published_at": "2026-12-22",
+            "retrieved_at": "2026-12-26T00:58:06.114Z",
+            "archive_url": null,
+            "lineage_id": "google-dc-supply-chain-adk-20261222"
+          }
+        ],
+        "falsifiers": [
+          "Compare matched cross-system questions with identical identity and source cut; score required predicates, denied access, valid result and maintenance time."
+        ],
+        "limitations": [
+          "Provider report of internal case; no independently measured query accuracy, enforcement coverage, deployment cost or linked architecture inspection."
+        ],
+        "title": "One governed semantic layer can serve both data users and coding agents.",
+        "summary": "Google describes an internal data-center supply-chain platform where an ADK semantic router resolves business concepts to versioned table, mandatory-filter, snapshot and precedence rules. The same guarded SQL tools are exposed through Remote MCP behind corporate SSO and tiered IAM, with server-side query validation. Google reports catching an unflagged chiller shortfall shortly after launch; this is a provider-reported internal case, not an independent measure of accuracy or enforcement.",
+        "why_it_matters": "For enterprise analytical agents, share business definitions and authorization across chat and application builders rather than relying on the model to reconstruct joins and filters. Test permitted and denied requests, snapshot fidelity, and correct results under the actual identity.",
+        "registered_at": "2026-12-26"
+      },
+      "evidence": [
+        {
+          "publisher": "Google / Nick Roan and Nestor Trejo Gimenez",
+          "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "role": "primary_provider_case_report",
+          "published_at": "2026-12-22",
+          "retrieved_at": "2026-12-26T00:58:06.114Z",
+          "archive_url": null,
+          "lineage_id": "google-dc-supply-chain-adk-20261222"
+        }
+      ],
+      "recorded_at": "2026-12-26T01:56:50.725Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/79d71afc9b5e5b3157913e94e6b72ef77bf8ea8c/docs/editorial-adoptions/2026-12-26-semantic-contracts-model-lifetime.md",
+        "accepted_at": "2026-12-26T01:55:48.587Z"
+      },
+      "note": "Original synthesis of bounded primary text observations. Owner adopted both exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event."
+    },
+    {
+      "id": "evt-jev-model-lifetime-2026-12-26",
+      "record_type": "signal",
+      "record_id": "sig-jev-model-lifetime-2026-12-26",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-jev-model-lifetime-2026-12-26",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-16",
+        "sources": [
+          {
+            "publisher": "TypeSafe AI",
+            "title": "Jev 1.16: One small step for model number, one giant leap for prod",
+            "url": "https://typesafe.ai/blog/jev-1-16",
+            "role": "primary_provider_announcement",
+            "published_at": "2026-12-16",
+            "retrieved_at": "2026-12-26T00:58:06.114Z",
+            "archive_url": null,
+            "lineage_id": "typesafe-jev-ltsafe-20261216"
+          }
+        ],
+        "falsifiers": [
+          "Compare actual supported-lifetime service and migration outcomes for pinned versions on matched tasks with thresholds and cost held explicit."
+        ],
+        "limitations": [
+          "Provider announcement, not a verified contract, independently measured availability, calibration or application upgrade result."
+        ],
+        "title": "Model API lifetime guarantees can matter more than a new benchmark.",
+        "summary": "TypeSafe AI announced Jev 1.16 as its first long-term-support model, with a stated 24-month lifespan guarantee and 12-month deprecation notice. The company also describes workspace-level spend and rate limits; long-context and image performance remain flagged as risky, and tasks tuned to old thresholds may need checks. These are provider terms and claims, not measured long-term availability or calibration.",
+        "why_it_matters": "Treat the model version as a production dependency. Test stability, threshold migration, and the cost of parallel version support; a model release or announced lifetime alone does not prove the application can safely upgrade.",
+        "registered_at": "2026-12-26"
+      },
+      "evidence": [
+        {
+          "publisher": "TypeSafe AI",
+          "title": "Jev 1.16: One small step for model number, one giant leap for prod",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "role": "primary_provider_announcement",
+          "published_at": "2026-12-16",
+          "retrieved_at": "2026-12-26T00:58:06.114Z",
+          "archive_url": null,
+          "lineage_id": "typesafe-jev-ltsafe-20261216"
+        }
+      ],
+      "recorded_at": "2026-12-26T01:56:50.727Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/79d71afc9b5e5b3157913e94e6b72ef77bf8ea8c/docs/editorial-adoptions/2026-12-26-semantic-contracts-model-lifetime.md",
+        "accepted_at": "2026-12-26T01:55:48.587Z"
+      },
+      "note": "Original synthesis of bounded primary text observations. Owner adopted both exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event."
     }
   ]
 }
