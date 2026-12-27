@@ -11803,6 +11803,64 @@
         "accepted_at": "2026-12-26T01:55:48.587Z"
       },
       "note": "Original synthesis of bounded primary text observations. Owner adopted both exact Signals for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event."
+    },
+    {
+      "id": "evt-small-open-model-task-lag-2026-12-27",
+      "record_type": "signal",
+      "record_id": "sig-small-open-model-task-lag-2026-12-27",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-small-open-model-task-lag-2026-12-27",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-22",
+        "sources": [
+          {
+            "publisher": "Epoch AI / Avery Yen",
+            "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+            "role": "independent_benchmark_analysis",
+            "published_at": "2026-12-22",
+            "retrieved_at": "2026-12-27T01:04:00.165Z",
+            "archive_url": null,
+            "lineage_id": "epoch-laptop-open-models-eci-gap-20261222"
+          }
+        ],
+        "falsifiers": [
+          "Reassess with matched local and hosted task outcomes by category, hardware, context, and cost, using the same evaluation version."
+        ],
+        "limitations": [
+          "December 21 ECI refit; some task-specific comparisons are lower bounds because of missing scores; single coding task, different engines/quantizations, no matched production quality/cost."
+        ],
+        "title": "Small open-weight models catch up unevenly across tasks.",
+        "summary": "Epoch AI estimates an average 11.2-month gap between frontier models and downloadable models below 40 billion parameters on its Epoch Capabilities Index since January 2024, widening to 16.2 months by December 2026 in the fitted trends. Its task-specific comparisons show much longer delays for factual recall than for coding, and three models completed the coding portion of one test on a 48 GB MacBook Pro. This is a benchmark-specific historical estimate and a small local demonstration, not a forecast of uniform catch-up or proof of production performance.",
+        "why_it_matters": "Evaluate a local model against the actual task mix, context length, runtime and hardware rather than treating a single benchmark lag as a replacement schedule.",
+        "registered_at": "2026-12-27"
+      },
+      "evidence": [
+        {
+          "publisher": "Epoch AI / Avery Yen",
+          "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "role": "independent_benchmark_analysis",
+          "published_at": "2026-12-22",
+          "retrieved_at": "2026-12-27T01:04:00.165Z",
+          "archive_url": null,
+          "lineage_id": "epoch-laptop-open-models-eci-gap-20261222"
+        }
+      ],
+      "recorded_at": "2026-12-27T03:24:06.076Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/0bb89a28d638cb870984a9611a879c6ee7a99e43/docs/editorial-adoptions/2026-12-27-small-open-model-task-lag.md",
+        "accepted_at": "2026-12-27T03:22:59.232Z"
+      },
+      "note": "Original synthesis of bounded source observations. Owner adopted the exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event."
     }
   ]
 }
