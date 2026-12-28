@@ -11861,6 +11861,64 @@
         "accepted_at": "2026-12-27T03:22:59.232Z"
       },
       "note": "Original synthesis of bounded source observations. Owner adopted the exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event."
+    },
+    {
+      "id": "evt-doppio-proof-guided-optimization-2026-12-28",
+      "record_type": "signal",
+      "record_id": "sig-doppio-proof-guided-optimization-2026-12-28",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-doppio-proof-guided-optimization-2026-12-28",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-24",
+        "sources": [
+          {
+            "publisher": "Daejun Park, Soonho Kong, Marc Brooker (AWS)",
+            "title": "Verified optimization for Doppio, a Lean proof checker",
+            "url": "https://leanprover.github.io/doppio/",
+            "role": "primary_research_report",
+            "published_at": "2026-12-24",
+            "retrieved_at": "2026-12-28T01:00:05.210Z",
+            "archive_url": null,
+            "lineage_id": "aws-doppio-20261224"
+          }
+        ],
+        "falsifiers": [
+          "Compare exact proved release binaries on matched workloads including unsupported and invalid exports, with proof-checking cost and trusted assumptions explicit."
+        ],
+        "limitations": [
+          "Author-reported benchmark, not rerun; proof and assumptions described by authors, linked theorem, artifacts, images and full tests not independently inspected."
+        ],
+        "title": "Proof-guided optimization can retain a fixed acceptance guarantee across agent rewrites.",
+        "summary": "AWS researchers describe Doppio, an experimental Lean proof checker written in assembly by agents. Each retained faster executable must be proved to accept only declarations accepted by a verified reference checker. The team reports reducing instruction count on the same Mathlib export from 176.5 billion to 99.1 billion over 40 hours; the release may decline valid unsupported inputs, and the guarantee depends on the proved binary, modeled CPU, Linux behavior and reference-checker assumptions. This is one specialized workload, not evidence that arbitrary agent changes are correct.",
+        "why_it_matters": "For agent-driven optimization, keep a fixed acceptance property and require proof against the exact release artifact alongside a matched performance benchmark; passing tests alone does not establish soundness.",
+        "registered_at": "2026-12-28"
+      },
+      "evidence": [
+        {
+          "publisher": "Daejun Park, Soonho Kong, Marc Brooker (AWS)",
+          "title": "Verified optimization for Doppio, a Lean proof checker",
+          "url": "https://leanprover.github.io/doppio/",
+          "role": "primary_research_report",
+          "published_at": "2026-12-24",
+          "retrieved_at": "2026-12-28T01:00:05.210Z",
+          "archive_url": null,
+          "lineage_id": "aws-doppio-20261224"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-28T01:24:58.304Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/5a229f4887d5807f2aa78deeebf595cff61c33be/docs/editorial-adoptions/2026-12-28-doppio-proof-guided-optimization.md",
+        "accepted_at": "2026-12-28T01:23:10.705Z"
+      }
     }
   ]
 }
