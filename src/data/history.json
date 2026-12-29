@@ -11919,6 +11919,64 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/5a229f4887d5807f2aa78deeebf595cff61c33be/docs/editorial-adoptions/2026-12-28-doppio-proof-guided-optimization.md",
         "accepted_at": "2026-12-28T01:23:10.705Z"
       }
+    },
+    {
+      "id": "evt-fastapi-mcp-authorization-2026-12-29",
+      "record_type": "signal",
+      "record_id": "sig-fastapi-mcp-authorization-2026-12-29",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-fastapi-mcp-authorization-2026-12-29",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-29",
+        "sources": [
+          {
+            "publisher": "FastAPI",
+            "title": "MCP - Model Context Protocol",
+            "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+            "role": "primary_project_documentation",
+            "published_at": null,
+            "retrieved_at": "2026-12-29T01:06:11.832Z",
+            "archive_url": null,
+            "lineage_id": "fastapi-fastmcp-tutorial"
+          }
+        ],
+        "falsifiers": [
+          "A matched HTTP/MCP test on the documented versions showing both interfaces enforce the same intended authorization and reject caller-supplied server-owned context would demonstrate safe parity for that deployment."
+        ],
+        "limitations": [
+          "Documentation only; no release-date claim, implementation audit, exploit reproduction or deployed configuration verified."
+        ],
+        "title": "Sharing a function between HTTP and MCP does not share its authorization policy.",
+        "summary": "FastAPI documents an integration with FastMCP that lets developers expose a simple Python function both as an HTTP endpoint and as a tool for AI clients. Its tutorial warns that FastAPI dependencies, including global ones, do not automatically protect MCP tools. It describes separate MCP authentication and dependency wiring. This is a documented integration boundary, not a reported breach or proof that all existing applications are exposed.",
+        "why_it_matters": "When adding an agent-facing interface to an existing API, test unauthorized calls and attempts to supply server-owned identity or scope through both transports; a shared business function is not a shared security boundary.",
+        "registered_at": "2026-12-29"
+      },
+      "evidence": [
+        {
+          "publisher": "FastAPI",
+          "title": "MCP - Model Context Protocol",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "role": "primary_project_documentation",
+          "published_at": null,
+          "retrieved_at": "2026-12-29T01:06:11.832Z",
+          "archive_url": null,
+          "lineage_id": "fastapi-fastmcp-tutorial"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-29T01:40:55.012Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/886cd9c0f418d9fba0d34b6ac1df8969501c8529/docs/editorial-adoptions/2026-12-29-fastapi-mcp-authorization.md",
+        "accepted_at": "2026-12-29T01:39:54.848Z"
+      }
     }
   ]
 }
