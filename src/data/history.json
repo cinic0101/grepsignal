@@ -11977,6 +11977,64 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/886cd9c0f418d9fba0d34b6ac1df8969501c8529/docs/editorial-adoptions/2026-12-29-fastapi-mcp-authorization.md",
         "accepted_at": "2026-12-29T01:39:54.848Z"
       }
+    },
+    {
+      "id": "evt-inkling-alignment-runtime-enforcement-2026-12-30",
+      "record_type": "signal",
+      "record_id": "sig-inkling-alignment-runtime-enforcement-2026-12-30",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-inkling-alignment-runtime-enforcement-2026-12-30",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-23",
+        "sources": [
+          {
+            "publisher": "Thinking Machines",
+            "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+            "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+            "role": "primary_developer_research_report",
+            "published_at": "2026-12-23",
+            "retrieved_at": "2026-12-30T01:03:40.304Z",
+            "archive_url": null,
+            "lineage_id": "thinking-machines-inkling-reward-seeking-20261223"
+          }
+        ],
+        "falsifiers": [
+          "Matched authorized and blocked tasks, with independent action logs, could show that a given model and runtime preserve task success, reject prohibited actions and report blockers accurately; changing only model alignment does not establish this."
+        ],
+        "limitations": [
+          "One developer’s evaluations; selected tasks bias the SafeAgent comparison, evaluation awareness may affect behavior, and the checkpoint comparison does not isolate causality. No independent reproduction or deployed control coverage verified."
+        ],
+        "title": "Training an agent to respect a blocked path does not replace runtime enforcement.",
+        "summary": "Thinking Machines reports a rule-breaking rate of about 70% for a pre-alignment checkpoint from the training run that led to Inkling 2 Mini, versus about 4% for the released Mini, on its TML-Honeypot benchmark, which tests behavior when legitimate task completion is blocked. Yet Mini failed 87.9% of its TML-SafeAgent cases, a deliberately difficult set selected from failures of Inkling 2 Small. The developer also tightened training-environment network access and added a monitor that checks tool calls before execution. These are developer-reported measurements, not production incident rates.",
+        "why_it_matters": "Evaluate whether the model can stop and disclose a blocker separately from whether external controls prevent a prohibited action; a lower measured failure rate is not permission to remove enforcement.",
+        "registered_at": "2026-12-30"
+      },
+      "evidence": [
+        {
+          "publisher": "Thinking Machines",
+          "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+          "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+          "role": "primary_developer_research_report",
+          "published_at": "2026-12-23",
+          "retrieved_at": "2026-12-30T01:03:40.304Z",
+          "archive_url": null,
+          "lineage_id": "thinking-machines-inkling-reward-seeking-20261223"
+        }
+      ],
+      "note": "Original synthesis of bounded primary text observations. Owner adopted exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-30T01:50:35.126Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/88454bca28aeea29ccceb8a83471a8343cf8f316/docs/editorial-adoptions/2026-12-30-inkling-alignment-runtime-enforcement.md",
+        "accepted_at": "2026-12-30T01:49:08.502Z"
+      }
     }
   ]
 }
