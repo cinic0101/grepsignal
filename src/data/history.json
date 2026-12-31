@@ -12035,6 +12035,122 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/88454bca28aeea29ccceb8a83471a8343cf8f316/docs/editorial-adoptions/2026-12-30-inkling-alignment-runtime-enforcement.md",
         "accepted_at": "2026-12-30T01:49:08.502Z"
       }
+    },
+    {
+      "id": "evt-recursive-judge-human-divergence-2026-12-31",
+      "record_type": "signal",
+      "record_id": "sig-recursive-judge-human-divergence-2026-12-31",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-recursive-judge-human-divergence-2026-12-31",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-24",
+        "sources": [
+          {
+            "publisher": "Su Hyeong Lee, Jordan Fisher, Ben Levinstein",
+            "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+            "url": "https://arxiv.org/abs/2612.40127",
+            "role": "primary_research_preprint",
+            "published_at": "2026-12-24",
+            "retrieved_at": "2026-12-31T01:04:36Z",
+            "archive_url": null,
+            "lineage_id": "slopbench-preprint-2612.40127v1"
+          }
+        ],
+        "falsifiers": [
+          "Reassess if independent replications across tasks, revision strategies and readers show the same divergence or show that targeted edits avoid it."
+        ],
+        "limitations": [
+          "The abstract does not establish the causal mechanism, full sampling details, or downstream usefulness beyond the reported judgments."
+        ],
+        "title": "Recursive AI editing can win model approval while losing human preference",
+        "summary": "In the SlopBench preprint, Lee, Fisher and Levinstein followed 50 Opus 4.8 answers through 16 whole-answer revision rounds on open-ended conceptual tasks. Five Claude-family judges preferred the final over the original in 98–100% of comparisons, and three GPT-family judges did so in 69–86%; blinded human judgments favored the final in just 8%. These are author-reported preferences in this particular experiment, not objective accuracy or the failure rate of editing agents generally.",
+        "why_it_matters": "For writing or reasoning without a definitive answer checker, repeated agreement from related models can reward changes that readers dislike. Keep original drafts and use blinded, task-relevant human comparisons on representative work before using judge-score gains as an acceptance gate. Reassess if independent replications across tasks, revision strategies and readers show the same divergence or show that targeted edits avoid it. The abstract does not establish the causal mechanism, full sampling details, or downstream usefulness beyond the reported judgments.",
+        "registered_at": "2026-12-31"
+      },
+      "evidence": [
+        {
+          "publisher": "Su Hyeong Lee, Jordan Fisher, Ben Levinstein",
+          "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+          "url": "https://arxiv.org/abs/2612.40127",
+          "role": "primary_research_preprint",
+          "published_at": "2026-12-24",
+          "retrieved_at": "2026-12-31T01:04:36Z",
+          "archive_url": null,
+          "lineage_id": "slopbench-preprint-2612.40127v1"
+        }
+      ],
+      "note": "Original synthesis of bounded primary abstract observations. Owner adopted exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-31T01:15:20.024Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/5ff516f4f4020e25f496a828f700156d6e373a71/docs/editorial-adoptions/2026-12-31-slopbench-unute.md",
+        "accepted_at": "2026-12-31T01:14:15.653Z"
+      }
+    },
+    {
+      "id": "evt-unute-specification-proof-boundary-2026-12-31",
+      "record_type": "signal",
+      "record_id": "sig-unute-specification-proof-boundary-2026-12-31",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-unute-specification-proof-boundary-2026-12-31",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-26",
+        "sources": [
+          {
+            "publisher": "Shun Kashiwa, Sierra Rowley, Daniel Bonkowsky, Vivien Rindisbacher, Shravan Narayan, Deian Stefan",
+            "title": "A fast, formally verified, and trustworthy Wasm compiler",
+            "url": "https://arxiv.org/abs/2612.42643",
+            "role": "primary_research_preprint",
+            "published_at": "2026-12-26",
+            "retrieved_at": "2026-12-31T01:04:36Z",
+            "archive_url": null,
+            "lineage_id": "unute-preprint-2612.42643v1"
+          }
+        ],
+        "falsifiers": [
+          "On matched verification tasks, compare specifications from agent-led and independently reviewed workflows against a separately authored intended-behavior oracle, including adversarial cases; if independent review does not improve intent-match, the process recommendation would be weakened."
+        ],
+        "limitations": [
+          "The abstract does not establish support for every WebAssembly extension, sandbox security, or applicability to arbitrary code."
+        ],
+        "title": "A checked compiler proof can still target the wrong specification",
+        "summary": "Kashiwa and colleagues report that their first agent-led WebAssembly compiler passed the specification tests and had a mechanically checked proof of about 100,000 lines, yet the specifications themselves contained subtle errors. For Unute, the authors then wrote their own specification of roughly 2,400 lines, built on established WasmCert-Coq and CompCert semantics, and used agents to assist proof development. They report Wasm 1.0 support and competitive SPEC 2006 performance; the results and proof assumptions have not been independently reproduced here.",
+        "why_it_matters": "A proof checks that a program satisfies a stated contract, not that the contract captures the intended behavior. For agent-generated safety-critical code, keep specification ownership and review independent from implementation and proof generation. Evidence such as adversarial specification tests and independent semantic review matters alongside proof checking. The abstract does not establish support for every WebAssembly extension, sandbox security, or applicability to arbitrary code.",
+        "registered_at": "2026-12-31"
+      },
+      "evidence": [
+        {
+          "publisher": "Shun Kashiwa, Sierra Rowley, Daniel Bonkowsky, Vivien Rindisbacher, Shravan Narayan, Deian Stefan",
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "url": "https://arxiv.org/abs/2612.42643",
+          "role": "primary_research_preprint",
+          "published_at": "2026-12-26",
+          "retrieved_at": "2026-12-31T01:04:36Z",
+          "archive_url": null,
+          "lineage_id": "unute-preprint-2612.42643v1"
+        }
+      ],
+      "note": "Original synthesis of bounded primary abstract observations. Owner adopted exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update, relation or prediction event.",
+      "recorded_at": "2026-12-31T01:15:20.024Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/5ff516f4f4020e25f496a828f700156d6e373a71/docs/editorial-adoptions/2026-12-31-slopbench-unute.md",
+        "accepted_at": "2026-12-31T01:14:15.653Z"
+      }
     }
   ]
 }
