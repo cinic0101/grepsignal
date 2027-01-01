@@ -12151,6 +12151,184 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/5ff516f4f4020e25f496a828f700156d6e373a71/docs/editorial-adoptions/2026-12-31-slopbench-unute.md",
         "accepted_at": "2026-12-31T01:14:15.653Z"
       }
+    },
+    {
+      "id": "evt-firecracker-local-parity-2027-01-01",
+      "record_type": "signal",
+      "record_id": "sig-firecracker-local-parity-2027-01-01",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-firecracker-local-parity-2027-01-01",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2027-01-01",
+        "sources": [
+          {
+            "publisher": "exoharness",
+            "title": "Firecracker for macOS",
+            "url": "https://github.com/exoharness/firecracker-macos",
+            "role": "primary_project_documentation",
+            "published_at": null,
+            "retrieved_at": "2027-01-01T01:06:39Z",
+            "archive_url": null,
+            "lineage_id": "firecracker-local-parity-20270101"
+          }
+        ],
+        "falsifiers": [
+          "Reassess if independent cross-platform tests establish equivalent scoped behavior."
+        ],
+        "limitations": [
+          "No independent implementation inspection, security, snapshot or performance test; exact release timestamp unverified."
+        ],
+        "title": "Local Firecracker API compatibility is not production isolation parity",
+        "summary": "The exoharness Firecracker for macOS project adapts Firecracker 1.19.0 to run on Apple Silicon using Hypervisor.framework, retaining Firecracker APIs and guest devices for local development. The project says it is not maintained by the upstream Firecracker team, lacks the Linux jailer and seccomp filters, and cannot load snapshots across Linux and macOS. Its documentation describes the supported subset, not an independently tested security or performance result.",
+        "why_it_matters": "A shared VM control API can reduce development friction without making two host security boundaries equivalent. Use a local port for API integration tests and check isolation, network policy and snapshot recovery separately on the intended Linux deployment. Reassess if independent cross-platform tests establish equivalent scoped behavior.",
+        "registered_at": "2027-01-01"
+      },
+      "evidence": [
+        {
+          "publisher": "exoharness",
+          "title": "Firecracker for macOS",
+          "url": "https://github.com/exoharness/firecracker-macos",
+          "role": "primary_project_documentation",
+          "published_at": null,
+          "retrieved_at": "2027-01-01T01:06:39Z",
+          "archive_url": null,
+          "lineage_id": "firecracker-local-parity-20270101"
+        }
+      ],
+      "note": "Original bounded synthesis. Owner adopted exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update or relation.",
+      "recorded_at": "2027-01-01T02:08:19.058Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/1c4542013801e25d7a83ae2aff232dc3066186ff/docs/editorial-adoptions/2027-01-01-firecracker-mooth-open-weight.md",
+        "accepted_at": "2027-01-01T02:06:49Z"
+      }
+    },
+    {
+      "id": "evt-workspace-diff-telemetry-2027-01-01",
+      "record_type": "signal",
+      "record_id": "sig-workspace-diff-telemetry-2027-01-01",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-workspace-diff-telemetry-2027-01-01",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2026-12-31",
+        "sources": [
+          {
+            "publisher": "Clark Holton, Mooth",
+            "title": "ChatGPT Desktop uploads local code with training and analytics off",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+            "role": "primary_researcher_report",
+            "published_at": "2026-12-31",
+            "retrieved_at": "2027-01-01T01:06:39Z",
+            "archive_url": null,
+            "lineage_id": "workspace-diff-telemetry-20270101"
+          }
+        ],
+        "falsifiers": [
+          "Reassess on vendor fix or independently reproduced negative result under the same conditions."
+        ],
+        "limitations": [
+          "No independently reproduced client test, vendor response, server behavior or deployment-wide scope verified."
+        ],
+        "title": "A desktop privacy opt-out may not cover workspace-diff telemetry",
+        "summary": "In a December 31 report, Clark Holton at Mooth describes testing ChatGPT Desktop build 26.1218.102019 on macOS arm64 in an isolated VM with synthetic files. Despite disabling training and local analytics settings, the author reports that an ordinary turn with no agent edits transmitted uncommitted tracked-file changes and untracked files not excluded by Git ignore rules to an analytics endpoint, which acknowledged receipt. Subsequent turns included external terminal edits. The author reports the path is gated by ChatGPT account mode, a remote feature flag and review configuration, and identifies Enterprise Zero Data Retention, standalone CLI and API-key/custom-endpoint modes as outside this reported path. This is a researcher-reported client observation, not an independently reproduced incident or evidence about server retention, training use, other builds or actual customer exposure.",
+        "why_it_matters": "A privacy toggle and the absence of tool calls do not by themselves establish a no-egress boundary. For confidential repositories, require a scoped synthetic-data test of the actual client version, account mode and outbound payload before relying on the opt-out; use a company-approved alternative pending verification. A vendor fix or independently reproduced negative result under the same conditions would change the assessment.",
+        "registered_at": "2027-01-01"
+      },
+      "evidence": [
+        {
+          "publisher": "Clark Holton, Mooth",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "role": "primary_researcher_report",
+          "published_at": "2026-12-31",
+          "retrieved_at": "2027-01-01T01:06:39Z",
+          "archive_url": null,
+          "lineage_id": "workspace-diff-telemetry-20270101"
+        }
+      ],
+      "note": "Original bounded synthesis. Owner adopted exact Signal for public draft preparation only; no claim of publication, deployment, coverage change, Thread update or relation.",
+      "recorded_at": "2027-01-01T02:08:19.058Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/1c4542013801e25d7a83ae2aff232dc3066186ff/docs/editorial-adoptions/2027-01-01-firecracker-mooth-open-weight.md",
+        "accepted_at": "2027-01-01T02:06:49Z"
+      }
+    },
+    {
+      "id": "evt-pred-open-weight-capability-cost-2026-12-31-unresolved-2027-01-01",
+      "record_type": "prediction",
+      "record_id": "pred-open-weight-capability-cost-2026-12-31",
+      "expected_version": 3,
+      "kind": "resolve",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "outcome": "unresolved",
+        "supersedes_resolution": null
+      },
+      "evidence": [
+        {
+          "publisher": "Artificial Analysis",
+          "title": "LLM Leaderboard",
+          "url": "https://artificialanalysis.ai/leaderboards/models/",
+          "role": "registered_resolution_source",
+          "published_at": null,
+          "retrieved_at": "2027-01-01T01:04:40Z",
+          "archive_url": null,
+          "lineage_id": "artificial-analysis-index"
+        },
+        {
+          "publisher": "Artificial Analysis",
+          "title": "LLM Leaderboard (registered open-weight query)",
+          "url": "https://artificialanalysis.ai/leaderboards/models?is_open_weights=open_source",
+          "role": "registered_resolution_source",
+          "published_at": null,
+          "retrieved_at": "2027-01-01T01:04:40Z",
+          "archive_url": null,
+          "lineage_id": "artificial-analysis-index"
+        },
+        {
+          "publisher": "Artificial Analysis",
+          "title": "Progress Index v1 Methodology",
+          "url": "https://artificialanalysis.ai/methodology/progress-index",
+          "role": "methodology_diagnostic",
+          "published_at": null,
+          "retrieved_at": "2027-01-01T01:04:40Z",
+          "archive_url": null,
+          "lineage_id": "artificial-analysis-index"
+        },
+        {
+          "publisher": "Artificial Analysis",
+          "title": "Announcing Intelligence Index v5.1",
+          "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+          "role": "methodology_diagnostic",
+          "published_at": "2026-12-18",
+          "retrieved_at": "2027-01-01T01:04:40Z",
+          "archive_url": null,
+          "lineage_id": "artificial-analysis-index"
+        }
+      ],
+      "note": "At the original deadline, the available evidence does not establish an eligible same-model tuple. Both registered Artificial Analysis views returned all weights and cost per task after the cutoff; that is not a frozen historical census or split-token pricing. Artificial Analysis changed the Intelligence Index after registration, and its methodology explicitly cautions against long-run cross-version comparison. No verified comparable bridge to the original 46 threshold was found. Since the failure criterion requires the same comparable Index and pricing fields at the deadline, neither success nor failure is established. Recommend unresolved, no Brier score; preserve original probability and deadline. Reassess if dated evidence from the registered sources establishes a comparable eligible tuple or sufficient comparable deadline coverage.",
+      "recorded_at": "2027-01-01T02:08:19.058Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/1c4542013801e25d7a83ae2aff232dc3066186ff/docs/editorial-adoptions/2027-01-01-firecracker-mooth-open-weight.md",
+        "accepted_at": "2027-01-01T02:06:53Z"
+      }
     }
   ]
 }
