@@ -12329,6 +12329,136 @@
         "reference": "https://github.com/cinic0101/grepsignal/blob/1c4542013801e25d7a83ae2aff232dc3066186ff/docs/editorial-adoptions/2027-01-01-firecracker-mooth-open-weight.md",
         "accepted_at": "2027-01-01T02:06:53Z"
       }
+    },
+    {
+      "id": "evt-dino-video-decoder-inference-2027-01-02",
+      "record_type": "signal",
+      "record_id": "sig-dino-video-decoder-inference-2027-01-02",
+      "expected_version": 0,
+      "kind": "register",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "id": "sig-dino-video-decoder-inference-2027-01-02",
+        "type": "second_order_effect",
+        "status": "emerging",
+        "source_count": 1,
+        "source_organization_count": 1,
+        "evidence_since": "2027-01-02",
+        "sources": [
+          {
+            "publisher": "dimentary",
+            "title": "DINO.mp4",
+            "url": "https://github.com/dimentary/dino-mp4",
+            "role": "primary_project_documentation",
+            "published_at": null,
+            "retrieved_at": "2027-01-02T01:06:34Z",
+            "archive_url": null,
+            "lineage_id": "dino-video-inference-20270102"
+          }
+        ],
+        "falsifiers": [
+          "Reassess if independent matched workloads show equivalent quality and end-to-end cost/operational behavior."
+        ],
+        "limitations": [
+          "No independent model run, benchmark reproduction, exact release date, implementation or license text review."
+        ],
+        "title": "A video decoder can execute a small vision model, but that does not establish ordinary inference parity",
+        "summary": "The independent DINO.mp4 project reports compiling a quantized, frozen vision backbone distilled from DINOv3, plus task heads, into H.264 video instructions. Stock FFmpeg 8.0 decodes those instructions to run segmentation, relative depth and tracking; the tracker also updates a small classifier inside the decoder from a first-frame annotation. The author reports 9.9 images/s for features and 7.7 images/s for segmentation on an Apple M4 Pro using six-image CPU batches, including temporary file creation, decoder startup and tensor extraction but excluding source loading and preview saving. Input packing and output extraction still happen outside the decoder. This is a small author-reported experiment, not a measured replacement for conventional inference engines.",
+        "why_it_matters": "A widely deployed decoder can be a compilation target for specialized computation, but a compatible media format is not evidence of a usable general-purpose ML runtime. Evaluate the complete pipeline against a matched conventional model on latency, accuracy, memory and operational constraints; transcoding changes the computation. The project’s selected results and custom evaluations cannot establish production suitability.",
+        "registered_at": "2027-01-02"
+      },
+      "evidence": [
+        {
+          "publisher": "dimentary",
+          "title": "DINO.mp4",
+          "url": "https://github.com/dimentary/dino-mp4",
+          "role": "primary_project_documentation",
+          "published_at": null,
+          "retrieved_at": "2027-01-02T01:06:34Z",
+          "archive_url": null,
+          "lineage_id": "dino-video-inference-20270102"
+        }
+      ],
+      "note": "Original bounded synthesis. Owner adopted exact new Signal for public draft preparation only; no claim of publication or deployment.",
+      "recorded_at": "2027-01-02T01:58:54.708Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/e3cc7717b95823ed2dbe0d0cd88fe512e5d5494c/docs/editorial-adoptions/2027-01-02-dino-mooth-corroboration.md",
+        "accepted_at": "2027-01-02T01:57:31Z"
+      }
+    },
+    {
+      "id": "evt-workspace-diff-telemetry-corroboration-2027-01-02",
+      "record_type": "signal",
+      "record_id": "sig-workspace-diff-telemetry-2027-01-01",
+      "expected_version": 1,
+      "kind": "revise",
+      "proposed_by": "dot editorial operator",
+      "payload": {
+        "limitations": [
+          "Two separate researcher-reported synthetic tests; no independent test by GrepSignal, direct vendor response, mitigation verification, valid credential exposure, other build or retention/training evidence."
+        ],
+        "falsifiers": [
+          "Reassess against verified vendor fix and independently reproduced negative outbound test under the same conditions."
+        ],
+        "sources": [
+          {
+            "publisher": "Clark Holton, Mooth",
+            "title": "ChatGPT Desktop uploads local code with training and analytics off",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+            "role": "primary_researcher_report",
+            "published_at": "2026-12-31",
+            "retrieved_at": "2027-01-02T01:06:34Z",
+            "archive_url": null,
+            "lineage_id": "workspace-diff-telemetry-20270101"
+          },
+          {
+            "publisher": "jimmykane",
+            "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+            "url": "https://github.com/openai/codex/issues/71902",
+            "role": "primary_researcher_report",
+            "published_at": "2026-12-31",
+            "retrieved_at": "2027-01-02T01:06:34Z",
+            "archive_url": null,
+            "lineage_id": "workspace-diff-linux-71902"
+          }
+        ],
+        "source_count": 2,
+        "source_organization_count": 2,
+        "summary": "On December 31, Clark Holton at Mooth reported that an isolated macOS arm64 test of ChatGPT Desktop build 26.1218.102019 uploaded tracked and unignored untracked Git changes to an analytics endpoint despite disabled training and local analytics, even on a turn without agent edits. Mooth describes account-mode, feature-flag and review-configuration gates and identifies Enterprise Zero Data Retention, standalone CLI and API-key/custom-endpoint modes as outside its reported path; this is not independent assurance for those modes. A separate report by GitHub user jimmykane on December 31 describes a December 30 test of the same build on Linux ARM64 in a disposable Debian container. The reporter observed four synthetic diff submissions acknowledged with HTTP 200, two on turns where the native analytics client reported disabled; a manual between-turn edit was included separately. The reports corroborate a version-specific client behavior across two platforms, not independently verified customer exposure, server retention or training. In a January 1 follow-up jimmykane attributes a disabled feature and server-side mitigation to a vendor response, which has not been independently read or verified here.",
+        "why_it_matters": "A privacy toggle and absence of agent edits are not sufficient evidence of no egress. For confidential repositories use a company-approved alternative pending a scoped synthetic outbound check of the actual version and account mode. Treat the reported mitigation as a reason to retest, not as a confirmed fix or data-deletion receipt."
+      },
+      "evidence": [
+        {
+          "publisher": "Clark Holton, Mooth",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "role": "primary_researcher_report",
+          "published_at": "2026-12-31",
+          "retrieved_at": "2027-01-02T01:06:34Z",
+          "archive_url": null,
+          "lineage_id": "workspace-diff-telemetry-20270101"
+        },
+        {
+          "publisher": "jimmykane",
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "role": "primary_researcher_report",
+          "published_at": "2026-12-31",
+          "retrieved_at": "2027-01-02T01:06:34Z",
+          "archive_url": null,
+          "lineage_id": "workspace-diff-linux-71902"
+        }
+      ],
+      "note": "Owner adopted this exact scoped revision for public draft preparation only: separately reported synthetic Linux test corroborates version-specific evidence; prior registration remains intact. No independently verified fix, deletion, exposure, retention or training.",
+      "recorded_at": "2027-01-02T01:58:54.708Z",
+      "acceptance": {
+        "actor": "GrepSignal owner",
+        "scope": "publication",
+        "reference": "https://github.com/cinic0101/grepsignal/blob/e3cc7717b95823ed2dbe0d0cd88fe512e5d5494c/docs/editorial-adoptions/2027-01-02-dino-mooth-corroboration.md",
+        "accepted_at": "2027-01-02T01:57:31Z"
+      }
     }
   ]
 }
